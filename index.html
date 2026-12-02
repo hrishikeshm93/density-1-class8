@@ -1,0 +1,2023 @@
+<!DOCTYPE html>
+<html lang="en" class="light" data-palette="ocean">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NCERT Class 8 Science E-Book: Floating, Sinking &amp; Density | Hrishikesh M, PGT Physics</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft': '0 10px 30px -10px rgba(15, 23, 42, 0.10)',
+            'soft-dark': '0 12px 32px -10px rgba(0, 0, 0, 0.45)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* ==================== DYNAMIC COLOR PALETTE TOKENS ==================== */
+    :root, html[data-palette="ocean"] {
+      --hero-from: #0f172a;
+      --hero-via: #172554;
+      --hero-to: #1e1b4b;
+      --accent: #2563eb;
+      --accent-hover: #1d4ed8;
+      --accent-2: #06b6d4;
+      --accent-soft: #eff6ff;
+      --accent-border: #bfdbfe;
+      --accent-text: #1d4ed8;
+    }
+    html[data-palette="emerald"] {
+      --hero-from: #064e3b;
+      --hero-via: #065f46;
+      --hero-to: #115e59;
+      --accent: #059669;
+      --accent-hover: #047857;
+      --accent-2: #14b8a6;
+      --accent-soft: #ecfdf5;
+      --accent-border: #a7f3d0;
+      --accent-text: #047857;
+    }
+    html[data-palette="violet"] {
+      --hero-from: #1e1b4b;
+      --hero-via: #4c1d95;
+      --hero-to: #701a75;
+      --accent: #7c3aed;
+      --accent-hover: #6d28d9;
+      --accent-2: #e879f9;
+      --accent-soft: #f5f3ff;
+      --accent-border: #ddd6fe;
+      --accent-text: #6d28d9;
+    }
+    html[data-palette="sunset"] {
+      --hero-from: #431407;
+      --hero-via: #9a3412;
+      --hero-to: #881337;
+      --accent: #ea580c;
+      --accent-hover: #c2410c;
+      --accent-2: #f59e0b;
+      --accent-soft: #fff7ed;
+      --accent-border: #fed7aa;
+      --accent-text: #c2410c;
+    }
+
+    /* Theme Utility Classes powered by CSS Variables */
+    .theme-hero {
+      background: linear-gradient(135deg, var(--hero-from) 0%, var(--hero-via) 52%, var(--hero-to) 100%);
+    }
+    .theme-btn {
+      background-color: var(--accent);
+      color: #ffffff;
+    }
+    .theme-btn:hover {
+      background-color: var(--accent-hover);
+    }
+    .theme-gradient {
+      background: linear-gradient(135deg, var(--accent) 0%, var(--accent-2) 100%);
+    }
+    .theme-badge {
+      background-color: var(--accent-soft);
+      color: var(--accent-text);
+      border: 1px solid var(--accent-border);
+    }
+    html.dark .theme-badge {
+      background-color: rgba(255, 255, 255, 0.08);
+      color: #e2e8f0;
+      border-color: rgba(255, 255, 255, 0.16);
+    }
+    .theme-tab-active {
+      background-color: var(--accent) !important;
+      color: #ffffff !important;
+      box-shadow: 0 6px 16px -4px rgba(15, 23, 42, 0.28);
+    }
+
+    /* Smooth Scrolling & Scrollbar */
+    html { scroll-behavior: smooth; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Tab Fade Transition */
+    .tab-panel {
+      display: none;
+      animation: fadeSlideIn 0.35s ease-out forwards;
+    }
+    .tab-panel.active {
+      display: block;
+    }
+    @keyframes fadeSlideIn {
+      from { opacity: 0; transform: translateY(10px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Realistic Gentle Water Bobbing */
+    @keyframes bobOnSurface {
+      0%, 100% { transform: translate(-50%, 0px) rotate(-1.5deg); }
+      50% { transform: translate(-50%, -3px) rotate(1.5deg); }
+    }
+    .bobbing-surface {
+      animation: bobOnSurface 3s ease-in-out infinite;
+    }
+
+    /* Surface Ripple on Splash */
+    @keyframes rippleOut {
+      0% { transform: translateX(-50%) scaleX(0.3); opacity: 0.9; }
+      100% { transform: translateX(-50%) scaleX(2.2); opacity: 0; }
+    }
+    .splash-ripple {
+      animation: rippleOut 0.8s ease-out forwards;
+    }
+
+    /* Digital LCD Font Style */
+    .lcd-display {
+      font-family: 'Courier New', Courier, monospace;
+      letter-spacing: 0.08em;
+      text-shadow: 0 0 10px rgba(52, 211, 153, 0.6);
+    }
+
+    input[type="range"] {
+      accent-color: var(--accent);
+    }
+  </style>
+</head>
+
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 font-sans antialiased transition-colors duration-300">
+
+  <!-- ==================== TOP HERO HEADER WITH PALETTE & DARK MODE CONTROLS ==================== -->
+  <header class="theme-hero relative overflow-hidden text-white shadow-xl transition-all duration-500">
+    <!-- Decorative Ambient Orbs -->
+    <div class="pointer-events-none absolute -top-28 -right-20 h-80 w-80 rounded-full bg-white/10 blur-3xl"></div>
+    <div class="pointer-events-none absolute -bottom-28 -left-20 h-72 w-72 rounded-full bg-cyan-300/15 blur-3xl"></div>
+
+    <div class="relative mx-auto max-w-7xl px-4 pt-4 pb-6 sm:px-6 lg:px-8">
+      <!-- TOP UTILITY BAR: Palette Switcher & Dark Mode Toggle -->
+      <div class="mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-white/15 pb-3.5">
+        <div class="flex flex-wrap items-center gap-2">
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-white/15 backdrop-blur-sm border border-white/20 px-3 py-1 text-[11px] font-bold tracking-wide text-white">
+            📘 NCERT Class 8 • Curiosity Science
+          </span>
+          <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-400/20 border border-emerald-300/30 px-3 py-1 text-[11px] font-bold text-emerald-100">
+            🧪 Chapter 9 • Interactive E-Book
+          </span>
+        </div>
+
+        <!-- Theme & Palette Control Pill -->
+        <div class="flex flex-wrap items-center gap-2.5">
+          <!-- Color Palette Toggle Group -->
+          <div class="flex items-center gap-1.5 rounded-full bg-black/25 backdrop-blur-md border border-white/15 px-3 py-1.5" title="Change Color Palette">
+            <span class="text-[11px] font-semibold text-white/80 mr-1 hidden sm:inline">🎨 Palette:</span>
+            <button onclick="setPalette('ocean')" id="pal-ocean" aria-label="Ocean Blue Palette" class="pal-dot h-5 w-5 rounded-full bg-gradient-to-br from-blue-500 to-cyan-400 ring-2 ring-white scale-110 transition"></button>
+            <button onclick="setPalette('emerald')" id="pal-emerald" aria-label="Emerald Lab Palette" class="pal-dot h-5 w-5 rounded-full bg-gradient-to-br from-emerald-500 to-teal-300 opacity-75 hover:opacity-100 transition"></button>
+            <button onclick="setPalette('violet')" id="pal-violet" aria-label="Royal Violet Palette" class="pal-dot h-5 w-5 rounded-full bg-gradient-to-br from-violet-500 to-fuchsia-400 opacity-75 hover:opacity-100 transition"></button>
+            <button onclick="setPalette('sunset')" id="pal-sunset" aria-label="Sunset Amber Palette" class="pal-dot h-5 w-5 rounded-full bg-gradient-to-br from-orange-500 to-amber-400 opacity-75 hover:opacity-100 transition"></button>
+          </div>
+
+          <!-- Dark / Light Mode Toggle Switch -->
+          <button id="darkModeToggle" onclick="toggleDarkMode()" class="flex items-center gap-2 rounded-full bg-black/25 hover:bg-black/35 backdrop-blur-md border border-white/20 px-3.5 py-1.5 text-xs font-bold text-white transition active:scale-95">
+            <span id="darkModeIcon">🌙</span>
+            <span id="darkModeLabel">Dark Mode</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- HERO TITLE & AUTHOR ATTRIBUTION -->
+      <div class="flex flex-col gap-5 md:flex-row md:items-center md:justify-between">
+        <div>
+          <h1 class="font-display text-2xl font-extrabold tracking-tight sm:text-3xl lg:text-4xl">
+            Floating, Sinking, Density &amp; Measurements
+          </h1>
+          <p class="mt-1.5 max-w-2xl text-sm text-white/85 sm:text-base">
+            Master Sections 9.4–9.5 and Activities 9.3–9.7 with scientifically accurate virtual labs, real-world analogies, worked numericals, and a gamified quiz.
+          </p>
+        </div>
+
+        <!-- Creator Credit Badge & Progress -->
+        <div class="flex flex-col items-start gap-2.5 md:items-end">
+          <div class="flex items-center gap-3 rounded-2xl bg-white/12 backdrop-blur-md border border-white/20 px-4 py-2.5 shadow-md">
+            <div class="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-amber-300 to-orange-500 text-base font-extrabold text-slate-950 shadow">
+              HM
+            </div>
+            <div>
+              <p class="text-[10px] uppercase tracking-widest text-white/75 font-bold">Interactive E-Book Created By</p>
+              <p class="font-display text-sm font-extrabold text-white">Hrishikesh M, PGT Physics</p>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-2 text-xs text-white/85">
+            <span>Module Progress:</span>
+            <div class="h-2 w-28 overflow-hidden rounded-full bg-white/20">
+              <div id="progressBar" class="h-full rounded-full bg-gradient-to-r from-amber-300 to-emerald-400 transition-all duration-500" style="width: 12.5%;"></div>
+            </div>
+            <span id="progressText" class="font-bold text-white">1/8</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== STICKY TAB NAVIGATION ==================== -->
+  <nav class="sticky top-0 z-40 border-b border-slate-200 dark:border-slate-800 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md shadow-sm transition-colors">
+    <div class="mx-auto max-w-7xl px-2 sm:px-6 lg:px-8">
+      <div id="tabBar" class="no-scrollbar flex items-center gap-1.5 overflow-x-auto py-3">
+        <button data-tab="tab-float" class="tab-btn theme-tab-active shrink-0 flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all">
+          <span>🌊</span> 9.4 Float or Sink
+        </button>
+        <button data-tab="tab-density" class="tab-btn shrink-0 flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>⚖️</span> 9.5 Density &amp; Units
+        </button>
+        <button data-tab="tab-mass" class="tab-btn shrink-0 flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>⏲️</span> Act 9.3: Mass Lab
+        </button>
+        <button data-tab="tab-volume" class="tab-btn shrink-0 flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>🧪</span> Act 9.4: Cylinder Scale
+        </button>
+        <button data-tab="tab-meniscus" class="tab-btn shrink-0 flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>👁️</span> Act 9.5: Meniscus
+        </button>
+        <button data-tab="tab-solids" class="tab-btn shrink-0 flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>🪨</span> Act 9.6 &amp; 9.7: Solids
+        </button>
+        <button data-tab="tab-practice" class="tab-btn shrink-0 flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>📝</span> Practice Numericals
+        </button>
+        <button data-tab="tab-quiz" class="tab-btn shrink-0 flex items-center gap-2 rounded-xl px-3.5 py-2 text-xs sm:text-sm font-semibold transition-all text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800">
+          <span>🏆</span> Gamified Quiz
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== MAIN E-BOOK CONTENT ==================== -->
+  <main class="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+
+    <!-- =====================================================================
+         TAB 1: 9.4 WHY DO OBJECTS FLOAT OR SINK IN WATER?
+         ===================================================================== -->
+    <section id="tab-float" class="tab-panel active space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span class="theme-badge rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider">Section 9.4</span>
+          <h2 class="mt-2 font-display text-2xl font-extrabold text-slate-900 dark:text-white sm:text-3xl">Why Do Objects Float or Sink in Water?</h2>
+        </div>
+        <span class="rounded-xl bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300">📖 Ref: NCERT Fig. 9.9</span>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-12">
+        <!-- Left Column: Concept + Diagrams + Real Life -->
+        <div class="lg:col-span-7 space-y-5">
+          <div class="rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-soft dark:shadow-soft-dark border border-slate-200/80 dark:border-slate-800">
+            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+              <span class="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-100 dark:bg-blue-900/50 text-blue-600 dark:text-blue-300">💡</span>
+              Core Concept: Buoyancy &amp; Heaviness
+            </h3>
+            <p class="mt-3 text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+              When we place different objects in water, some stay at the water surface (<strong class="text-blue-600 dark:text-cyan-400">float</strong>) while others drop to the bottom (<strong class="text-rose-600 dark:text-rose-400">sink</strong>). Notice that a floating object does <em>not</em> hover in the air—part of it always dips into the water!
+            </p>
+            <p class="mt-3 text-slate-600 dark:text-slate-300 leading-relaxed text-sm sm:text-base">
+              A <strong>wooden stick</strong> and an <strong>iron rod</strong> can have the exact same size (volume), yet the iron rod feels much heavier. In science, this "heaviness for a given size" is called <strong class="text-indigo-600 dark:text-indigo-400">Density</strong>.
+            </p>
+
+            <!-- Same Size Comparison Diagram -->
+            <div class="mt-5 rounded-xl bg-slate-50 dark:bg-slate-800/70 p-4 border border-slate-200 dark:border-slate-700">
+              <p class="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-3 text-center">Visual Comparison: Identical Volume, Different Density</p>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div class="flex flex-col items-center rounded-xl bg-amber-50/80 dark:bg-amber-950/30 p-3 border border-amber-200 dark:border-amber-800/50">
+                  <svg viewBox="0 0 180 65" class="w-40 h-14">
+                    <rect x="15" y="15" width="150" height="34" rx="8" fill="#d97706" stroke="#92400e" stroke-width="2"/>
+                    <path d="M25 25 Q60 21 95 26 T155 25" stroke="#fef3c7" stroke-width="1.5" fill="none" opacity="0.6"/>
+                    <path d="M25 37 Q70 41 115 36 T155 38" stroke="#fef3c7" stroke-width="1.5" fill="none" opacity="0.6"/>
+                  </svg>
+                  <p class="mt-1 font-bold text-amber-900 dark:text-amber-300 text-sm">Wooden Stick (Low Density)</p>
+                  <p class="text-xs text-amber-800 dark:text-amber-200/80 text-center">Mass packed loosely → <strong>Floats partially submerged</strong></p>
+                </div>
+                <div class="flex flex-col items-center rounded-xl bg-slate-100 dark:bg-slate-800 p-3 border border-slate-300 dark:border-slate-700">
+                  <svg viewBox="0 0 180 65" class="w-40 h-14">
+                    <defs>
+                      <linearGradient id="ironGrad" x1="0" y1="0" x2="0" y2="1">
+                        <stop offset="0%" stop-color="#94a3b8"/>
+                        <stop offset="50%" stop-color="#475569"/>
+                        <stop offset="100%" stop-color="#1e293b"/>
+                      </linearGradient>
+                    </defs>
+                    <rect x="15" y="15" width="150" height="34" rx="8" fill="url(#ironGrad)" stroke="#0f172a" stroke-width="2"/>
+                    <line x1="25" y1="23" x2="155" y2="23" stroke="#e2e8f0" stroke-width="2" opacity="0.5"/>
+                  </svg>
+                  <p class="mt-1 font-bold text-slate-900 dark:text-slate-100 text-sm">Iron Rod (High Density)</p>
+                  <p class="text-xs text-slate-600 dark:text-slate-400 text-center">Mass packed tightly → <strong>Sinks to the bottom</strong></p>
+                </div>
+              </div>
+            </div>
+
+            <!-- NCERT Important Note -->
+            <div class="mt-5 rounded-xl bg-amber-50 dark:bg-amber-950/40 border-l-4 border-amber-500 p-4">
+              <p class="text-xs font-bold uppercase tracking-wider text-amber-800 dark:text-amber-300">📌 Important NCERT Note</p>
+              <p class="mt-1 text-sm text-amber-900 dark:text-amber-100/90">
+                However, the <strong>density of a substance is NOT the only factor</strong> that decides whether it will float or sink in a particular liquid! (Shape and displaced water also matter—which is why a hollow steel ship floats while a solid steel nail sinks.)
+              </p>
+            </div>
+          </div>
+
+          <!-- Real-Life Connections -->
+          <div class="rounded-2xl bg-gradient-to-br from-cyan-50 to-blue-50 dark:from-slate-900 dark:to-slate-800 p-6 border border-cyan-200/70 dark:border-slate-700 shadow-soft">
+            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+              <span>🌍</span> Real-Life Connections from Your Kitchen
+            </h3>
+            <div class="mt-4 grid gap-3 sm:grid-cols-2">
+              <div class="rounded-xl bg-white dark:bg-slate-900/90 p-4 shadow-sm border border-cyan-100 dark:border-slate-700">
+                <div class="text-2xl">🍚</div>
+                <h4 class="mt-1 font-bold text-slate-800 dark:text-white text-sm">Washing Rice</h4>
+                <p class="mt-1 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Light <strong>husk particles float</strong> right on the water surface so they wash away easily, while denser <strong>rice grains sink</strong> to the bottom of the bowl.
+                </p>
+              </div>
+              <div class="rounded-xl bg-white dark:bg-slate-900/90 p-4 shadow-sm border border-cyan-100 dark:border-slate-700">
+                <div class="text-2xl">🛢️</div>
+                <h4 class="mt-1 font-bold text-slate-800 dark:text-white text-sm">Oil Layer on Water</h4>
+                <p class="mt-1 text-xs text-slate-600 dark:text-slate-300 leading-relaxed">
+                  Cooking oil (~0.91 g/cm³) is immiscible and less dense than water (1.0 g/cm³), so it spreads out into a <strong>golden floating layer</strong> directly on the water surface.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: SCIENTIFICALLY ACCURATE VIRTUAL WATER TANK -->
+        <div class="lg:col-span-5">
+          <div class="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800 h-full flex flex-col">
+            <div class="flex items-center justify-between mb-2">
+              <div>
+                <span class="text-[11px] font-bold uppercase tracking-wider text-blue-600 dark:text-cyan-400">Scientifically Calibrated Lab</span>
+                <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">Virtual Water Tank (Fig. 9.9)</h3>
+              </div>
+              <button onclick="resetTank()" class="rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700 transition">
+                🔄 Reset
+              </button>
+            </div>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mb-3">
+              Observe exact buoyancy: floating objects sit <strong>partially submerged right at the waterline</strong> based on their density ratio (ρ/ρ<sub>water</sub>)!
+            </p>
+
+            <!-- Object Selector Buttons -->
+            <div class="grid grid-cols-3 gap-2 mb-4">
+              <button onclick="dropObject('apple')" class="flex flex-col items-center rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-2 hover:border-blue-400 hover:bg-blue-50 dark:hover:bg-slate-700 transition text-xs font-semibold">
+                <span class="text-xl">🍎</span> Apple
+              </button>
+              <button onclick="dropObject('stone')" class="flex flex-col items-center rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-2 hover:border-blue-400 hover:bg-blue-50 dark:hover:bg-slate-700 transition text-xs font-semibold">
+                <span class="text-xl">🪨</span> Stone
+              </button>
+              <button onclick="dropObject('wood')" class="flex flex-col items-center rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-2 hover:border-blue-400 hover:bg-blue-50 dark:hover:bg-slate-700 transition text-xs font-semibold">
+                <span class="text-xl">🪵</span> Wood Block
+              </button>
+              <button onclick="dropObject('spoon')" class="flex flex-col items-center rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-2 hover:border-blue-400 hover:bg-blue-50 dark:hover:bg-slate-700 transition text-xs font-semibold">
+                <span class="text-xl">🥄</span> Steel Spoon
+              </button>
+              <button onclick="dropObject('oil')" class="flex flex-col items-center rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-2 hover:border-blue-400 hover:bg-blue-50 dark:hover:bg-slate-700 transition text-xs font-semibold">
+                <span class="text-xl">🧴</span> Pour Oil
+              </button>
+              <button onclick="dropObject('rice')" class="flex flex-col items-center rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 p-2 hover:border-blue-400 hover:bg-blue-50 dark:hover:bg-slate-700 transition text-xs font-semibold">
+                <span class="text-xl">🌾</span> Husk &amp; Rice
+              </button>
+            </div>
+
+            <!-- Realistic Layered Glass Tank (Waterline exactly at top: 32%) -->
+            <div id="waterTank" class="relative flex-1 min-h-[265px] w-full overflow-hidden rounded-2xl border-4 border-slate-300 dark:border-slate-600 bg-gradient-to-b from-slate-100 to-sky-50 dark:from-slate-800 dark:to-slate-800 shadow-inner">
+              <!-- Air Region Label -->
+              <span class="absolute top-2 left-3 z-30 text-[10px] font-bold uppercase tracking-widest text-slate-400">Air</span>
+
+              <!-- Back Water Body (behind objects) -->
+              <div class="absolute top-[32%] left-0 right-0 bottom-0 z-0 bg-gradient-to-b from-sky-300/60 via-blue-400/65 to-blue-600/75 dark:from-sky-500/40 dark:to-blue-900/75"></div>
+
+              <!-- Oil Surface Slick Layer (hidden until oil is poured) -->
+              <div id="oilSurfaceLayer" class="hidden absolute top-[29.5%] left-0 right-0 h-3 z-20 bg-gradient-to-r from-amber-300/90 via-yellow-400/90 to-amber-300/90 border-y border-amber-500/70 transition-all duration-700 flex items-center justify-center">
+                <span class="text-[9px] font-extrabold tracking-wider text-amber-950 uppercase">Oil Layer (0.91 g/cm³)</span>
+              </div>
+
+              <!-- Dropped Objects Layer (z-10: sits between back water & translucent front water) -->
+              <div id="tankItems" class="absolute inset-0 z-10 pointer-events-none"></div>
+
+              <!-- Front Translucent Water Overlay (z-20: makes submerged parts genuinely look UNDERWATER!) -->
+              <div class="pointer-events-none absolute top-[32%] left-0 right-0 bottom-0 z-20 bg-gradient-to-b from-cyan-300/25 to-blue-700/35 border-t-2 border-cyan-500/90">
+                <span class="absolute bottom-2 left-3 text-[10px] font-bold uppercase tracking-widest text-white/90 drop-shadow">Water (1.00 g/cm³)</span>
+              </div>
+            </div>
+
+            <!-- Live Explanation Box -->
+            <div id="tankFeedback" class="mt-3 rounded-xl bg-slate-900 dark:bg-slate-950 border border-slate-700 p-3.5 text-xs text-slate-200 leading-relaxed">
+              <span class="font-bold text-cyan-400">Lab Log:</span> Click any object above to drop it into water and observe exact waterline immersion!
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 2: 9.5 WHAT IS DENSITY? UNITS & RELATIVE DENSITY
+         ===================================================================== -->
+    <section id="tab-density" class="tab-panel space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span class="theme-badge rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider">Section 9.5</span>
+          <h2 class="mt-2 font-display text-2xl font-extrabold text-slate-900 dark:text-white sm:text-3xl">What Is Density? Units &amp; Relative Density</h2>
+        </div>
+        <span class="rounded-xl bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300">📖 Ref: NCERT Fig. 9.10 &amp; 9.11</span>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-12">
+        <!-- Uniform Forest Analogy Simulator -->
+        <div class="lg:col-span-6 rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-soft dark:shadow-soft-dark border border-slate-200/80 dark:border-slate-800">
+          <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white flex items-center gap-2">
+            <span>🌲</span> Everyday Analogies (Fig. 9.10)
+          </h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Imagine a <strong>crowded bus</strong> where many people are packed into the same space—that is <strong>high density</strong>. The same bus with only a few people is <strong>low density</strong>. Likewise, trees packed closely across a plot form a <em>dense forest</em>, while trees spread far apart across the same area form a <em>less dense forest</em>.
+          </p>
+
+          <!-- Scientifically Uniform Forest Packing Simulator -->
+          <div class="mt-4 rounded-xl bg-emerald-50/80 dark:bg-emerald-950/30 p-4 border border-emerald-200 dark:border-emerald-800/50">
+            <div class="flex items-center justify-between mb-2">
+              <label for="forestSlider" class="text-xs font-bold text-emerald-900 dark:text-emerald-200">Trees per Fixed Area:</label>
+              <span id="forestLabel" class="rounded-full bg-emerald-600 px-2.5 py-0.5 text-xs font-bold text-white">High Density (26 Trees)</span>
+            </div>
+            <input id="forestSlider" type="range" min="4" max="32" value="26" class="w-full cursor-pointer" oninput="updateForestSim(this.value)" />
+            <div id="forestCanvas" class="mt-3 relative h-32 w-full overflow-hidden rounded-xl bg-gradient-to-b from-sky-200 via-sky-100 to-emerald-400 dark:from-slate-800 dark:via-emerald-950 dark:to-emerald-800 border border-emerald-300 dark:border-emerald-700">
+              <!-- Uniformly spaced trees rendered by JS -->
+            </div>
+            <p class="mt-2 text-[11px] text-emerald-800 dark:text-emerald-300 text-center">Notice how the <strong>total land area stays fixed</strong> while the packing density changes uniformly!</p>
+          </div>
+
+          <div class="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div class="rounded-xl bg-indigo-50 dark:bg-indigo-950/40 p-3.5 border border-indigo-100 dark:border-indigo-800/60">
+              <p class="text-xs font-bold text-indigo-800 dark:text-indigo-300">✅ Independent of:</p>
+              <p class="mt-1 text-xs text-indigo-900 dark:text-indigo-100/90"><strong>Shape or Size!</strong> A tiny iron nail and a huge iron anchor have the exact same density.</p>
+            </div>
+            <div class="rounded-xl bg-rose-50 dark:bg-rose-950/40 p-3.5 border border-rose-100 dark:border-rose-800/60">
+              <p class="text-xs font-bold text-rose-800 dark:text-rose-300">🌡️ Dependent on:</p>
+              <p class="mt-1 text-xs text-rose-900 dark:text-rose-100/90"><strong>Temperature &amp; Pressure.</strong> Pressure primarily affects <em>gases</em>; effect on solids &amp; liquids is negligible.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Formula, Units & Interactive Calculator -->
+        <div class="lg:col-span-6 space-y-5">
+          <div class="theme-hero rounded-2xl p-6 text-white shadow-soft">
+            <p class="text-xs font-bold uppercase tracking-wider text-white/75">Scientific Definition</p>
+            <p class="mt-1 text-sm text-white/95">
+              <strong>Density</strong> is defined as the <strong>mass present in a unit volume</strong> of a substance.
+            </p>
+            <div class="mt-4 flex flex-col items-center justify-center rounded-xl bg-white/15 backdrop-blur-sm p-4 border border-white/20">
+              <div class="flex items-center gap-3 text-lg sm:text-2xl font-display font-extrabold">
+                <span>Density =</span>
+                <div class="flex flex-col items-center">
+                  <span class="border-b-2 border-white px-3 pb-0.5">Mass</span>
+                  <span class="pt-0.5">Volume</span>
+                </div>
+              </div>
+              <p class="mt-3 text-xs text-white/90">
+                SI Unit: <strong>kg/m³</strong> &nbsp;|&nbsp; Common Lab Units: <strong>g/cm³</strong> or <strong>g/mL</strong>
+              </p>
+            </div>
+            <div class="mt-4 rounded-xl bg-black/30 p-3 text-xs font-mono text-cyan-200">
+              <strong>Conversion Factor:</strong><br/>
+              1 kg/m³ = 1000 g/m³ = 1000 g / 1000 L = 1 g/L = 1 g / 1000 cm³<br/>
+              <span class="text-amber-300 font-bold">⇒ 1 g/cm³ = 1000 kg/m³</span>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+            <h3 class="font-display text-base font-bold text-slate-900 dark:text-white">🧮 Interactive Density &amp; Relative Density Explorer</h3>
+            <div class="mt-3 grid grid-cols-2 gap-3">
+              <div>
+                <label class="text-xs font-semibold text-slate-600 dark:text-slate-400">Mass (g)</label>
+                <input id="calcMass" type="number" value="27" min="0.1" step="0.1" oninput="updateDensityCalc()" class="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2 text-sm font-bold text-slate-900 dark:text-white focus:border-blue-500 focus:outline-none" />
+              </div>
+              <div>
+                <label class="text-xs font-semibold text-slate-600 dark:text-slate-400">Volume (cm³ or mL)</label>
+                <input id="calcVol" type="number" value="10" min="0.1" step="0.1" oninput="updateDensityCalc()" class="mt-1 w-full rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-800 px-3 py-2 text-sm font-bold text-slate-900 dark:text-white focus:border-blue-500 focus:outline-none" />
+              </div>
+            </div>
+            <div class="mt-3 flex flex-wrap gap-2">
+              <button onclick="setCalcPreset(27, 10)" class="rounded-lg bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-xs font-semibold hover:bg-blue-100 dark:hover:bg-slate-700">Aluminium (27g, 10cm³)</button>
+              <button onclick="setCalcPreset(910, 1000)" class="rounded-lg bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-xs font-semibold hover:bg-amber-100 dark:hover:bg-slate-700">Cooking Oil (910g, 1000mL)</button>
+              <button onclick="setCalcPreset(100, 100)" class="rounded-lg bg-slate-100 dark:bg-slate-800 px-2.5 py-1 text-xs font-semibold hover:bg-cyan-100 dark:hover:bg-slate-700">Water (100g, 100mL)</button>
+            </div>
+            <div class="mt-4 grid grid-cols-3 gap-2 text-center">
+              <div class="rounded-xl bg-blue-50 dark:bg-blue-950/40 p-2.5 border border-blue-100 dark:border-blue-900">
+                <p class="text-[10px] font-bold uppercase text-blue-600 dark:text-blue-300">Density (g/cm³)</p>
+                <p id="resGcm3" class="text-base font-extrabold text-blue-900 dark:text-white">2.70</p>
+              </div>
+              <div class="rounded-xl bg-indigo-50 dark:bg-indigo-950/40 p-2.5 border border-indigo-100 dark:border-indigo-900">
+                <p class="text-[10px] font-bold uppercase text-indigo-600 dark:text-indigo-300">SI Unit (kg/m³)</p>
+                <p id="resKgm3" class="text-base font-extrabold text-indigo-900 dark:text-white">2700</p>
+              </div>
+              <div class="rounded-xl bg-emerald-50 dark:bg-emerald-950/40 p-2.5 border border-emerald-100 dark:border-emerald-900">
+                <p class="text-[10px] font-bold uppercase text-emerald-600 dark:text-emerald-300">Relative Density</p>
+                <p id="resRel" class="text-base font-extrabold text-emerald-900 dark:text-white">2.70</p>
+              </div>
+            </div>
+            <p id="resVerdict" class="mt-2.5 text-center text-xs font-semibold text-slate-700 dark:text-slate-300"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Relative Density & Think Like a Scientist -->
+      <div class="grid gap-6 md:grid-cols-2">
+        <div class="rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-soft dark:shadow-soft-dark border border-slate-200/80 dark:border-slate-800">
+          <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">📊 Relative Density (Unitless Ratio)</h3>
+          <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+            Water at room temperature has a density very close to <strong>1 g/mL</strong> (10 mL ≈ 10 g, 100 mL ≈ 100 g). Aluminium (2.7 g/cm³) is <strong>2.7 times denser than water</strong>, so its relative density is <strong>2.7</strong>.
+          </p>
+          <div class="mt-4 rounded-xl bg-slate-50 dark:bg-slate-800 p-4 border border-slate-200 dark:border-slate-700 text-center">
+            <p class="font-display text-sm font-bold text-indigo-700 dark:text-indigo-300">
+              Relative Density = Density of substance ÷ Density of water at that temperature
+            </p>
+            <span class="mt-2 inline-block rounded-full bg-amber-100 dark:bg-amber-900/50 px-3 py-0.5 text-xs font-bold text-amber-800 dark:text-amber-300">⚠️ Pure number without any units!</span>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-gradient-to-br from-amber-50 to-orange-50 dark:from-amber-950/30 dark:to-slate-900 p-6 shadow-soft border border-amber-200 dark:border-amber-800/50 flex flex-col justify-between">
+          <div>
+            <span class="inline-flex items-center gap-1 rounded-full bg-amber-500 px-3 py-1 text-xs font-bold text-white">🔬 Think Like a Scientist (Fig. 9.11)</span>
+            <h3 class="mt-3 font-display text-lg font-bold text-slate-900 dark:text-white">Why does a 1 Litre Oil Bottle weigh only 910 g?</h3>
+            <p class="mt-2 text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+              1 Litre = <strong>1000 mL</strong>. While 1000 mL of water weighs <strong>1000 g</strong>, 1000 mL of cooking oil/ghee weighs only <strong>910 g</strong>!
+            </p>
+          </div>
+          <div class="mt-4 rounded-xl bg-white/90 dark:bg-slate-900 p-3.5 border border-amber-200 dark:border-amber-800/60 flex items-center justify-between gap-4">
+            <div class="text-xs text-slate-700 dark:text-slate-300">
+              <strong>Density of Oil</strong> = 910 g ÷ 1000 mL = <strong class="text-amber-700 dark:text-amber-400">0.91 g/mL</strong><br/>
+              Since 0.91 &lt; 1.00 g/mL, oil is <strong>less dense than water</strong> and floats on it!
+            </div>
+            <div class="text-4xl shrink-0">🧴</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 3: ACTIVITY 9.3 - MEASURING MASS (DIGITAL BALANCE)
+         ===================================================================== -->
+    <section id="tab-mass" class="tab-panel space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span class="theme-badge rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider">Section 9.5.1 • Activity 9.3</span>
+          <h2 class="mt-2 font-display text-2xl font-extrabold text-slate-900 dark:text-white sm:text-3xl">How to Measure Mass? (Virtual Weighing Lab)</h2>
+        </div>
+        <span class="rounded-xl bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300">📖 Ref: NCERT Fig. 9.12 &amp; 9.13</span>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-12">
+        <!-- Virtual Digital Weighing Balance -->
+        <div class="lg:col-span-7 rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+          <div class="flex items-center justify-between mb-2">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-emerald-600 dark:text-emerald-400">Interactive Activity 9.3</span>
+              <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">Digital Weighing Balance Simulator</h3>
+            </div>
+            <button onclick="balanceResetAll()" class="rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-200 dark:hover:bg-slate-700">🔄 Reset Lab</button>
+          </div>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mb-4">Exact NCERT Procedure: Switch ON → Place Watch Glass (or Beaker for liquid) → Press TARE → Place Sample!</p>
+
+          <!-- Balance Body -->
+          <div class="relative mx-auto max-w-md rounded-3xl bg-gradient-to-b from-slate-200 to-slate-300 dark:from-slate-700 dark:to-slate-800 p-6 border-2 border-slate-400 dark:border-slate-600 shadow-lg">
+            <!-- Pan -->
+            <div class="relative mx-auto h-32 w-56 rounded-full bg-gradient-to-br from-slate-100 via-slate-300 to-slate-400 dark:from-slate-500 dark:via-slate-600 dark:to-slate-700 border-4 border-slate-500 shadow-inner flex items-center justify-center">
+              <!-- Watch Glass / Beaker Visual -->
+              <div id="balContainerVis" class="hidden absolute inset-4 rounded-full bg-cyan-100/60 border-2 border-cyan-300 shadow-sm transition-all flex items-center justify-center overflow-hidden">
+                <div id="balWaterFill" class="hidden absolute inset-1 rounded-full bg-sky-400/55"></div>
+              </div>
+              <!-- Solid Object on Pan -->
+              <div id="balObjectVis" class="relative z-10 text-5xl transition-all duration-300 scale-0">🪨</div>
+            </div>
+
+            <!-- LCD -->
+            <div class="mt-5 rounded-2xl bg-slate-950 p-4 border-2 border-slate-700 flex items-center justify-between">
+              <div class="flex flex-col">
+                <span id="balStatusDot" class="text-[10px] font-bold uppercase tracking-widest text-slate-500">● OFF</span>
+                <span id="balTareBadge" class="hidden text-[10px] font-bold text-amber-400">TARE ACTIVE</span>
+              </div>
+              <div id="balLcd" class="lcd-display text-3xl sm:text-4xl font-bold text-slate-700">--.-- g</div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="mt-4 grid grid-cols-2 gap-3">
+              <button id="btnPower" onclick="balanceTogglePower()" class="rounded-xl bg-emerald-600 py-2.5 text-xs font-bold text-white shadow hover:bg-emerald-700 active:scale-95 transition">
+                ⏻ Switch ON
+              </button>
+              <button id="btnTare" onclick="balanceTare()" disabled class="rounded-xl bg-amber-500 py-2.5 text-xs font-bold text-white shadow hover:bg-amber-600 disabled:opacity-40 active:scale-95 transition">
+                ⚖️ TARE / Reset to 0
+              </button>
+            </div>
+          </div>
+
+          <!-- Controls -->
+          <div class="mt-5 grid gap-3 sm:grid-cols-2">
+            <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 p-3.5 border border-slate-200 dark:border-slate-700">
+              <p class="text-xs font-bold text-slate-700 dark:text-slate-300 mb-2">Step 2: Choose Container</p>
+              <div class="flex gap-2">
+                <button onclick="balancePlaceContainer('watchglass')" class="flex-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 py-2 text-xs font-semibold hover:border-blue-400 transition">
+                  🍽️ Watch Glass<br/><span class="text-[10px] text-slate-400">24.500 g</span>
+                </button>
+                <button onclick="balancePlaceContainer('beaker')" class="flex-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 py-2 text-xs font-semibold hover:border-blue-400 transition">
+                  🥛 Beaker<br/><span class="text-[10px] text-slate-400">45.200 g</span>
+                </button>
+              </div>
+            </div>
+            <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 p-3.5 border border-slate-200 dark:border-slate-700">
+              <p class="text-xs font-bold text-slate-700 dark:text-slate-300 mb-2">Step 4: Place Sample</p>
+              <div class="grid grid-cols-3 gap-1.5">
+                <button onclick="balancePlaceObject('stone')" class="rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 py-2 text-xs font-semibold hover:border-emerald-400">🪨 Stone</button>
+                <button onclick="balancePlaceObject('key')" class="rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 py-2 text-xs font-semibold hover:border-emerald-400">🗝️ Key</button>
+                <button onclick="balancePlaceObject('water')" class="rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 py-2 text-xs font-semibold hover:border-emerald-400">💧 50mL</button>
+              </div>
+            </div>
+          </div>
+
+          <div id="balFeedback" class="mt-3 rounded-xl bg-blue-50 dark:bg-blue-950/40 border border-blue-200 dark:border-blue-800 p-3 text-xs text-blue-900 dark:text-blue-200">
+            <strong>Instruction:</strong> Start by clicking <strong>Switch ON</strong> to power up the digital weighing balance (Fig. 9.12a).
+          </div>
+        </div>
+
+        <!-- Checklist & Mass vs Weight -->
+        <div class="lg:col-span-5 space-y-5">
+          <div class="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-soft dark:shadow-soft-dark border border-slate-200/80 dark:border-slate-800">
+            <h3 class="font-display text-base font-bold text-slate-900 dark:text-white">📋 NCERT Activity 9.3 Checklist</h3>
+            <ul class="mt-3 space-y-2 text-xs text-slate-600 dark:text-slate-300">
+              <li id="chk1" class="flex items-start gap-2 rounded-lg p-2 bg-slate-50 dark:bg-slate-800"><span>⬜</span> 1. Switch ON the digital weighing balance &amp; verify 0.000 g.</li>
+              <li id="chk2" class="flex items-start gap-2 rounded-lg p-2 bg-slate-50 dark:bg-slate-800"><span>⬜</span> 2. Place a dry watch glass (for solids) or beaker (for liquids).</li>
+              <li id="chk3" class="flex items-start gap-2 rounded-lg p-2 bg-slate-50 dark:bg-slate-800"><span>⬜</span> 3. Press <strong>TARE / Reset</strong> to zero the reading (Fig. 9.12b).</li>
+              <li id="chk4" class="flex items-start gap-2 rounded-lg p-2 bg-slate-50 dark:bg-slate-800"><span>⬜</span> 4. Place the stone carefully and note its mass (<strong>16.400 g</strong>, Fig. 9.12c).</li>
+            </ul>
+          </div>
+
+          <div class="theme-hero rounded-2xl p-5 text-white shadow-soft">
+            <span class="rounded-full bg-amber-400/20 border border-amber-300/40 px-2.5 py-0.5 text-[11px] font-bold text-amber-200">🚀 A Step Further (Fig. 9.13)</span>
+            <h3 class="mt-2 font-display text-lg font-bold">Mass vs. Weight</h3>
+            <div class="mt-3 grid grid-cols-2 gap-3 text-xs">
+              <div class="rounded-xl bg-white/12 p-3 border border-white/15">
+                <p class="font-bold text-cyan-200">Mass</p>
+                <p class="mt-1 text-white/85">Quantity of matter in an object.</p>
+                <p class="mt-2 font-bold">Units: g, kg</p>
+              </div>
+              <div class="rounded-xl bg-white/12 p-3 border border-white/15">
+                <p class="font-bold text-rose-200">Weight</p>
+                <p class="mt-1 text-white/85">Force by which Earth attracts an object.</p>
+                <p class="mt-2 font-bold">Unit: Newton (N)</p>
+              </div>
+            </div>
+            <p class="mt-3 text-xs text-white/85 leading-relaxed">
+              Most balances (except <strong>two-pan balances</strong>, Fig. 9.13) actually measure weight, but their scales are calibrated to display mass units (g or kg).
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 4: ACTIVITY 9.4 - MEASURING VOLUME & EXACT 10-DIVISION CYLINDER SCALE
+         ===================================================================== -->
+    <section id="tab-volume" class="tab-panel space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span class="theme-badge rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider">Activity 9.4</span>
+          <h2 class="mt-2 font-display text-2xl font-extrabold text-slate-900 dark:text-white sm:text-3xl">Measuring Volume &amp; Cylinder Accuracy</h2>
+        </div>
+        <span class="rounded-xl bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300">📖 Ref: NCERT Fig. 9.14, 9.15 &amp; 9.16</span>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-12">
+        <div class="lg:col-span-5 space-y-5">
+          <div class="rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-soft dark:shadow-soft-dark border border-slate-200/80 dark:border-slate-800">
+            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">🧃 What Is Volume? (Fig. 9.14)</h3>
+            <p class="mt-2 text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <strong>Volume</strong> is the space occupied by an object. A <strong>200 mL</strong> buttermilk (<em>chach</em>) pack occupies 200 cm³ of space.
+            </p>
+            <div class="mt-4 space-y-2 text-xs">
+              <div class="flex items-center justify-between rounded-xl bg-blue-50 dark:bg-blue-950/40 px-3.5 py-2.5 border border-blue-100 dark:border-blue-900">
+                <span class="font-semibold text-slate-700 dark:text-slate-300">SI Unit of Volume</span>
+                <span class="font-bold text-blue-700 dark:text-blue-300">cubic metre (m³)</span>
+              </div>
+              <div class="flex items-center justify-between rounded-xl bg-indigo-50 dark:bg-indigo-950/40 px-3.5 py-2.5 border border-indigo-100 dark:border-indigo-900">
+                <span class="font-semibold text-slate-700 dark:text-slate-300">1 Litre (L)</span>
+                <span class="font-bold text-indigo-700 dark:text-indigo-300">1 dm³ = 1000 mL</span>
+              </div>
+              <div class="flex items-center justify-between rounded-xl bg-emerald-50 dark:bg-emerald-950/40 px-3.5 py-2.5 border border-emerald-100 dark:border-emerald-900">
+                <span class="font-semibold text-slate-700 dark:text-slate-300">1 Millilitre (mL)</span>
+                <span class="font-bold text-emerald-700 dark:text-emerald-300">1 cm³ = 1 cc</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-2xl bg-gradient-to-br from-violet-50 to-indigo-50 dark:from-violet-950/40 dark:to-slate-900 p-5 border border-violet-200 dark:border-violet-800/60 shadow-soft">
+            <p class="text-xs font-bold uppercase tracking-wider text-violet-700 dark:text-violet-300">🤔 Think &amp; Answer (NCERT Question)</p>
+            <h4 class="mt-1 font-display text-base font-bold text-slate-900 dark:text-white">
+              "Why are measuring cylinders narrow and tall instead of wide and short like a beaker?"
+            </h4>
+            <button onclick="toggleReveal('narrowAnswer')" class="theme-btn mt-3 rounded-xl px-4 py-2 text-xs font-bold transition shadow">
+              💡 Reveal Scientific Reason
+            </button>
+            <div id="narrowAnswer" class="hidden mt-3 rounded-xl bg-white dark:bg-slate-900 p-3.5 text-xs text-slate-700 dark:text-slate-300 border border-violet-200 dark:border-violet-800 leading-relaxed">
+              A <strong>narrow cylinder</strong> spreads even a small volume of liquid over a <strong>greater vertical height</strong>. This keeps graduation marks well spaced apart, allowing much higher reading precision than a wide beaker!
+            </div>
+          </div>
+        </div>
+
+        <!-- EXACT 10-SUBDIVISION ZOOMED CYLINDER SCALE EXPLORER -->
+        <div class="lg:col-span-7 rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+          <span class="text-xs font-bold uppercase tracking-wider text-cyan-600 dark:text-cyan-400">Interactive Activity 9.4 • Exact 10-Division Scale</span>
+          <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">Measuring Cylinder Scale &amp; Least Count Explorer</h3>
+          <p class="mt-1 text-xs text-slate-500 dark:text-slate-400">Select a cylinder capacity to inspect its magnified scale—count all 10 subdivisions between two consecutive major marks!</p>
+
+          <div class="mt-4 flex flex-wrap gap-2">
+            <button onclick="selectCylinder(10)" id="cylBtn-10" class="cyl-btn rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-2 text-xs font-bold">10 mL</button>
+            <button onclick="selectCylinder(25)" id="cylBtn-25" class="cyl-btn rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-2 text-xs font-bold">25 mL</button>
+            <button onclick="selectCylinder(100)" id="cylBtn-100" class="cyl-btn theme-tab-active rounded-xl px-3.5 py-2 text-xs font-bold">100 mL (Fig. 9.16)</button>
+            <button onclick="selectCylinder(250)" id="cylBtn-250" class="cyl-btn rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-2 text-xs font-bold">250 mL</button>
+            <button onclick="selectCylinder(500)" id="cylBtn-500" class="cyl-btn rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-2 text-xs font-bold">500 mL</button>
+          </div>
+
+          <div class="mt-5 grid gap-5 sm:grid-cols-12 items-center">
+            <!-- Magnified Scientifically Accurate 10-Division Scale SVG -->
+            <div class="sm:col-span-5 flex flex-col items-center rounded-2xl bg-slate-50 dark:bg-slate-800/70 p-3 border border-slate-200 dark:border-slate-700">
+              <span class="text-[10px] font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1">🔍 Magnified Scale View</span>
+              <svg id="cylScaleSvg" viewBox="0 0 160 245" class="h-56 w-40"></svg>
+            </div>
+
+            <div class="sm:col-span-7 space-y-3">
+              <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 p-4 border border-slate-200 dark:border-slate-700 space-y-2 text-xs">
+                <div class="flex justify-between">
+                  <span class="text-slate-500 dark:text-slate-400">Maximum Capacity:</span>
+                  <strong id="cylMax" class="text-slate-900 dark:text-white">100 mL</strong>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500 dark:text-slate-400">Gap between 2 major marks:</span>
+                  <strong id="cylDiff" class="text-slate-900 dark:text-white">10 mL (10 to 20 mL)</strong>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500 dark:text-slate-400">Subdivisions between marks:</span>
+                  <strong id="cylDivs" class="text-slate-900 dark:text-white">10 equal divisions</strong>
+                </div>
+                <div class="flex justify-between">
+                  <span class="text-slate-500 dark:text-slate-400">Formula:</span>
+                  <strong id="cylFormula" class="text-cyan-700 dark:text-cyan-300">10 mL ÷ 10</strong>
+                </div>
+                <div class="border-t border-slate-200 dark:border-slate-700 pt-2 flex justify-between items-center">
+                  <span class="font-bold text-slate-800 dark:text-white">Smallest Reading (Least Count):</span>
+                  <span id="cylLC" class="theme-btn rounded-lg px-2.5 py-1 text-sm font-extrabold">1 mL</span>
+                </div>
+              </div>
+
+              <div class="rounded-xl bg-amber-50 dark:bg-amber-950/40 p-4 border border-amber-200 dark:border-amber-800/60">
+                <p class="text-xs font-bold text-amber-900 dark:text-amber-200">🎯 NCERT Challenge: You need to measure exactly 70 mL of water. Which cylinder is best?</p>
+                <div class="mt-2.5 flex flex-wrap gap-2">
+                  <button onclick="check70Choice(50)" class="rounded-lg bg-white dark:bg-slate-900 border border-amber-300 dark:border-amber-700 px-3 py-1.5 text-xs font-bold hover:bg-amber-100 dark:hover:bg-slate-800">50 mL</button>
+                  <button onclick="check70Choice(100)" class="rounded-lg bg-white dark:bg-slate-900 border border-amber-300 dark:border-amber-700 px-3 py-1.5 text-xs font-bold hover:bg-amber-100 dark:hover:bg-slate-800">100 mL</button>
+                  <button onclick="check70Choice(250)" class="rounded-lg bg-white dark:bg-slate-900 border border-amber-300 dark:border-amber-700 px-3 py-1.5 text-xs font-bold hover:bg-amber-100 dark:hover:bg-slate-800">250 mL / 500 mL</button>
+                </div>
+                <p id="choice70Feedback" class="mt-2 text-xs font-medium"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 5: ACTIVITY 9.5 - MENISCUS & TRUE GEOMETRIC PARALLAX LAB
+         ===================================================================== -->
+    <section id="tab-meniscus" class="tab-panel space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span class="theme-badge rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider">Activity 9.5</span>
+          <h2 class="mt-2 font-display text-2xl font-extrabold text-slate-900 dark:text-white sm:text-3xl">Master the Meniscus &amp; Eye-Level Reading</h2>
+        </div>
+        <span class="rounded-xl bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300">📖 Ref: NCERT Fig. 9.17 &amp; 9.18</span>
+      </div>
+
+      <div class="grid gap-6 lg:grid-cols-12">
+        <div class="lg:col-span-7 rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+          <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400">True Optical Ray Simulation (Fig. 9.18)</span>
+              <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">Meniscus &amp; Parallax Error Lab</h3>
+            </div>
+            <div class="flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1 text-xs font-bold">
+              <button id="btnWaterType" onclick="setLiquidType('water')" class="rounded-lg bg-sky-600 text-white px-3 py-1.5 transition">💧 Colourless (Water)</button>
+              <button id="btnColouredType" onclick="setLiquidType('coloured')" class="rounded-lg text-slate-600 dark:text-slate-300 px-3 py-1.5 transition">🟣 Coloured Liquid</button>
+            </div>
+          </div>
+
+          <div class="grid gap-4 sm:grid-cols-12 items-center mt-4">
+            <div class="sm:col-span-7 flex justify-center rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 p-3">
+              <svg id="meniscusSvg" viewBox="0 0 330 260" class="w-full max-w-[330px] h-64"></svg>
+            </div>
+
+            <div class="sm:col-span-5 space-y-4">
+              <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 p-3.5 border border-slate-200 dark:border-slate-700">
+                <label class="text-xs font-bold text-slate-700 dark:text-slate-200 flex justify-between">
+                  <span>👁️ Eye Position:</span>
+                  <span id="eyePosLabel" class="text-emerald-600 dark:text-emerald-400">Eye Level</span>
+                </label>
+                <input id="eyeSlider" type="range" min="-1" max="1" step="1" value="0" oninput="renderMeniscus()" class="mt-2 w-full cursor-pointer" />
+                <div class="flex justify-between text-[10px] font-semibold text-slate-400 mt-1">
+                  <span>Above (High)</span>
+                  <span>Level</span>
+                  <span>Below (Low)</span>
+                </div>
+              </div>
+
+              <div class="rounded-xl bg-slate-50 dark:bg-slate-800/70 p-3.5 border border-slate-200 dark:border-slate-700">
+                <p class="text-xs font-bold text-slate-700 dark:text-slate-200 mb-2">💧 Adjust Volume (Dropper):</p>
+                <div class="flex items-center justify-between gap-2">
+                  <button onclick="adjustMeniscusVol(-1)" class="flex-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold hover:bg-rose-50 dark:hover:bg-slate-700">− 1 mL</button>
+                  <span id="trueVolDisplay" class="font-display text-lg font-extrabold text-sky-600 dark:text-sky-400 px-2">50 mL</span>
+                  <button onclick="adjustMeniscusVol(1)" class="flex-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 py-2 text-xs font-bold hover:bg-sky-50 dark:hover:bg-slate-700">+ 1 mL</button>
+                </div>
+              </div>
+
+              <div id="meniscusReadout" class="rounded-xl p-3.5 text-xs"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-5 space-y-5">
+          <div class="rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-soft dark:shadow-soft-dark border border-slate-200/80 dark:border-slate-800">
+            <h3 class="font-display text-lg font-bold text-slate-900 dark:text-white">📏 Activity 9.5: Measuring 50 mL Correctly</h3>
+            <ol class="mt-3 space-y-2.5 text-sm text-slate-600 dark:text-slate-300 list-decimal list-inside">
+              <li>Place a clean, dry measuring cylinder on a <strong>flat horizontal surface</strong>.</li>
+              <li>Pour water slowly up to the 50 mL mark and fine-tune with a <strong>dropper</strong>.</li>
+              <li>Observe the curved surface called the <strong class="text-sky-600 dark:text-sky-400">Meniscus</strong>.</li>
+              <li>Keep your <strong>eyes strictly horizontal</strong> with the meniscus to eliminate parallax error.</li>
+            </ol>
+          </div>
+
+          <div class="theme-hero rounded-2xl p-5 text-white shadow-soft">
+            <h3 class="font-display text-base font-bold flex items-center gap-2">
+              <span>🎨</span> Golden Rule: Colourless vs. Coloured Liquids
+            </h3>
+            <div class="mt-3 space-y-3 text-xs">
+              <div class="rounded-xl bg-white/15 p-3 border border-white/20">
+                <p class="font-bold text-cyan-200">💧 Water &amp; Colourless Liquids:</p>
+                <p class="mt-1">Read the scale mark aligned with the <strong>BOTTOM of the meniscus</strong>.</p>
+              </div>
+              <div class="rounded-xl bg-white/15 p-3 border border-white/20">
+                <p class="font-bold text-pink-200">🟣 Coloured Liquids (e.g., KMnO₄, ink):</p>
+                <p class="mt-1">Read the scale mark aligned with the <strong>TOP of the meniscus</strong>!</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 6: ACTIVITIES 9.6 & 9.7 - REGULAR CUBOIDS & IRREGULAR DISPLACEMENT
+         ===================================================================== -->
+    <section id="tab-solids" class="tab-panel space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span class="theme-badge rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider">Activities 9.6 &amp; 9.7</span>
+          <h2 class="mt-2 font-display text-2xl font-extrabold text-slate-900 dark:text-white sm:text-3xl">Volume of Regular &amp; Irregular Solids → Density!</h2>
+        </div>
+        <span class="rounded-xl bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300">📖 Ref: NCERT Fig. 9.19 &amp; Table 9.2</span>
+      </div>
+
+      <!-- Activity 9.6 Regular Cuboid -->
+      <div class="rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-wider text-orange-600 dark:text-orange-400">Activity 9.6: Let Us Calculate</span>
+            <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">Volume of Regular Cuboid Objects</h3>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="setCuboid(25, 18, 2)" class="rounded-lg bg-orange-50 dark:bg-orange-950/50 border border-orange-200 dark:border-orange-800 px-3 py-1.5 text-xs font-bold text-orange-800 dark:text-orange-300">📓 NCERT Notebook (25×18×2)</button>
+            <button onclick="setCuboid(30, 20, 12)" class="rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-bold text-slate-700 dark:text-slate-200">👟 Shoe Box</button>
+            <button onclick="setCuboid(2, 2, 2)" class="rounded-lg bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-bold text-slate-700 dark:text-slate-200">🎲 Dice</button>
+          </div>
+        </div>
+
+        <div class="grid gap-6 md:grid-cols-12 items-center">
+          <div class="md:col-span-5 space-y-3">
+            <div>
+              <label class="flex justify-between text-xs font-bold text-slate-700 dark:text-slate-300"><span>Length (l)</span><span id="lblL" class="text-orange-600 dark:text-orange-400">25 cm</span></label>
+              <input id="cubL" type="range" min="2" max="35" value="25" oninput="updateCuboid()" class="w-full" />
+            </div>
+            <div>
+              <label class="flex justify-between text-xs font-bold text-slate-700 dark:text-slate-300"><span>Width (w)</span><span id="lblW" class="text-orange-600 dark:text-orange-400">18 cm</span></label>
+              <input id="cubW" type="range" min="2" max="25" value="18" oninput="updateCuboid()" class="w-full" />
+            </div>
+            <div>
+              <label class="flex justify-between text-xs font-bold text-slate-700 dark:text-slate-300"><span>Height (h)</span><span id="lblH" class="text-orange-600 dark:text-orange-400">2 cm</span></label>
+              <input id="cubH" type="range" min="1" max="15" value="2" oninput="updateCuboid()" class="w-full" />
+            </div>
+          </div>
+
+          <div class="md:col-span-3 flex justify-center">
+            <svg id="cuboidSvg" viewBox="0 0 180 140" class="w-44 h-36"></svg>
+          </div>
+
+          <div class="md:col-span-4 rounded-2xl bg-gradient-to-br from-orange-500 to-amber-500 p-5 text-white text-center shadow">
+            <p class="text-xs font-bold uppercase tracking-wider text-orange-100">Formula: Volume = l × w × h</p>
+            <p id="cubEquation" class="mt-2 font-mono text-sm font-semibold">25 cm × 18 cm × 2 cm</p>
+            <p id="cubResult" class="mt-1 font-display text-3xl font-extrabold">900 cm³</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Activity 9.7 Water Displacement Lab -->
+      <div class="rounded-2xl bg-white dark:bg-slate-900 p-6 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+        <div class="mb-4">
+          <span class="text-xs font-bold uppercase tracking-wider text-blue-600 dark:text-cyan-400">Activity 9.7: Water Displacement Method (Fig. 9.19)</span>
+          <h3 class="font-display text-xl font-bold text-slate-900 dark:text-white">Volume &amp; Density of Irregular Solids</h3>
+          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Lower each irregular solid completely into 50 mL of water and watch the meniscus rise by the exact volume of the solid!</p>
+        </div>
+
+        <div class="grid gap-6 lg:grid-cols-12 items-start">
+          <div class="lg:col-span-5 flex flex-col items-center rounded-2xl bg-slate-50 dark:bg-slate-800/70 p-5 border border-slate-200 dark:border-slate-700">
+            <div class="flex flex-wrap justify-center gap-2 mb-4">
+              <button onclick="selectIrregular('stone')" id="irr-stone" class="irr-btn theme-tab-active rounded-xl px-3 py-1.5 text-xs font-bold">🪨 Stone (16.4 g)</button>
+              <button onclick="selectIrregular('key')" id="irr-key" class="irr-btn rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 px-3 py-1.5 text-xs font-bold">🗝️ Metal Key (23.4 g)</button>
+              <button onclick="selectIrregular('bolt')" id="irr-bolt" class="irr-btn rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 px-3 py-1.5 text-xs font-bold">🔩 Brass Bolt (33.6 g)</button>
+            </div>
+
+            <svg id="dispSvg" viewBox="0 0 190 250" class="w-48 h-60"></svg>
+
+            <button id="btnDipToggle" onclick="toggleDipObject()" class="theme-btn mt-4 w-full rounded-xl py-2.5 text-sm font-bold shadow-md active:scale-95 transition">
+              ⬇️ Lower Object with Thread
+            </button>
+          </div>
+
+          <div class="lg:col-span-7 space-y-4">
+            <div class="overflow-x-auto rounded-xl border border-slate-200 dark:border-slate-700">
+              <div class="theme-hero px-4 py-2.5 text-xs font-bold text-white">Table 9.2: Volume of Irregular Solids (Auto-Recorded from Lab)</div>
+              <table class="w-full text-left text-xs">
+                <thead class="bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200">
+                  <tr>
+                    <th class="p-2.5">Object</th>
+                    <th class="p-2.5">Initial (A)</th>
+                    <th class="p-2.5">Final (B)</th>
+                    <th class="p-2.5">Displaced (B−A)</th>
+                    <th class="p-2.5">Volume (cm³)</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-slate-100 dark:divide-slate-800 bg-white dark:bg-slate-900">
+                  <tr class="bg-emerald-50/60 dark:bg-emerald-950/30">
+                    <td class="p-2.5 font-bold">1. Stone</td>
+                    <td class="p-2.5">50 mL</td>
+                    <td class="p-2.5 font-bold">55 mL</td>
+                    <td class="p-2.5 font-semibold text-blue-600 dark:text-cyan-400">5 mL</td>
+                    <td class="p-2.5 font-bold text-emerald-700 dark:text-emerald-400">5 cm³</td>
+                  </tr>
+                  <tr id="row-key" class="text-slate-400">
+                    <td class="p-2.5 font-semibold">2. Metal Key</td>
+                    <td class="p-2.5">50 mL</td>
+                    <td class="p-2.5">—</td>
+                    <td class="p-2.5">—</td>
+                    <td class="p-2.5">—</td>
+                  </tr>
+                  <tr id="row-bolt" class="text-slate-400">
+                    <td class="p-2.5 font-semibold">3. Brass Bolt</td>
+                    <td class="p-2.5">50 mL</td>
+                    <td class="p-2.5">—</td>
+                    <td class="p-2.5">—</td>
+                    <td class="p-2.5">—</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            <div class="rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/60 p-3 text-xs text-amber-900 dark:text-amber-200">
+              <strong>Note:</strong> The displaced liquid volume in <strong>mL</strong> equals the solid's volume in <strong>cm³</strong> (1 mL = 1 cm³).
+            </div>
+
+            <div class="theme-hero rounded-2xl p-5 text-white shadow-soft">
+              <p class="text-xs font-bold uppercase tracking-wider text-cyan-200">🧮 Let Us Calculate the Density!</p>
+              <p class="mt-1 text-xs text-white/80">Combining Mass (Activity 9.3) &amp; Volume (Activity 9.7):</p>
+              <div id="finalDensityFormula" class="mt-3 flex flex-wrap items-center gap-3 font-display text-lg sm:text-xl font-extrabold">
+                <span>Density (Stone) =</span>
+                <span class="rounded-lg bg-white/15 px-3 py-1">16.400 g ÷ 5 cm³</span>
+                <span class="text-emerald-300">= 3.28 g/cm³</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 7: PRACTICE QUESTIONS & NUMERICALS (5 QUESTIONS)
+         ===================================================================== -->
+    <section id="tab-practice" class="tab-panel space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span class="theme-badge rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider">Exam Prep &amp; Numericals</span>
+          <h2 class="mt-2 font-display text-2xl font-extrabold text-slate-900 dark:text-white sm:text-3xl">Practice Questions with Step-by-Step Solutions</h2>
+        </div>
+        <span class="rounded-xl bg-slate-100 dark:bg-slate-800 px-3 py-1.5 text-xs font-medium text-slate-600 dark:text-slate-300">✍️ 4 Numericals + 1 Conceptual</span>
+      </div>
+
+      <div class="space-y-4">
+        <div class="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+          <span class="rounded-md bg-blue-100 dark:bg-blue-900/50 px-2 py-0.5 text-[11px] font-bold text-blue-700 dark:text-blue-300">Numerical 1 • Density &amp; Relative Density</span>
+          <h3 class="mt-2 font-display text-base font-bold text-slate-900 dark:text-white">
+            Q1. A solid metal block has a mass of 54 g and a volume of 20 cm³. Calculate: (a) its density in g/cm³, (b) its density in SI unit (kg/m³), and (c) its relative density with respect to water. Will it float or sink in water?
+          </h3>
+          <button onclick="toggleReveal('sol1')" class="theme-btn mt-3 rounded-xl px-4 py-2 text-xs font-bold transition">👁️ Show Step-by-Step Solution</button>
+          <div id="sol1" class="hidden mt-4 rounded-xl bg-slate-50 dark:bg-slate-800 p-4 border border-slate-200 dark:border-slate-700 text-sm text-slate-700 dark:text-slate-200 space-y-1.5">
+            <p><strong>Given:</strong> Mass (m) = 54 g, Volume (V) = 20 cm³</p>
+            <p><strong>(a) Density in g/cm³:</strong> 54 g ÷ 20 cm³ = <strong class="text-blue-600 dark:text-cyan-400">2.7 g/cm³</strong></p>
+            <p><strong>(b) SI Unit (kg/m³):</strong> 2.7 × 1000 = <strong class="text-blue-600 dark:text-cyan-400">2700 kg/m³</strong></p>
+            <p><strong>(c) Relative Density:</strong> 2.7 ÷ 1 = <strong class="text-emerald-600 dark:text-emerald-400">2.7 (unitless)</strong>. Since 2.7 &gt; 1.0, it will <strong>sink</strong>.</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+          <span class="rounded-md bg-orange-100 dark:bg-orange-900/50 px-2 py-0.5 text-[11px] font-bold text-orange-700 dark:text-orange-300">Numerical 2 • Regular Cuboid (Activity 9.6)</span>
+          <h3 class="mt-2 font-display text-base font-bold text-slate-900 dark:text-white">
+            Q2. A wooden cuboid measures 10 cm × 5 cm × 4 cm and has a mass of 160 g. Find its volume and density. Will it float in water?
+          </h3>
+          <button onclick="toggleReveal('sol2')" class="theme-btn mt-3 rounded-xl px-4 py-2 text-xs font-bold transition">👁️ Show Step-by-Step Solution</button>
+          <div id="sol2" class="hidden mt-4 rounded-xl bg-slate-50 dark:bg-slate-800 p-4 border border-slate-200 dark:border-slate-700 text-sm text-slate-700 dark:text-slate-200 space-y-1.5">
+            <p><strong>Volume:</strong> V = l × w × h = 10 × 5 × 4 = <strong class="text-orange-600 dark:text-orange-400">200 cm³</strong></p>
+            <p><strong>Density:</strong> 160 g ÷ 200 cm³ = <strong class="text-blue-600 dark:text-cyan-400">0.8 g/cm³</strong></p>
+            <p><strong>Result:</strong> Since 0.8 g/cm³ &lt; 1.0 g/cm³, the wooden block will <strong>float</strong> (80% submerged)!</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+          <span class="rounded-md bg-emerald-100 dark:bg-emerald-900/50 px-2 py-0.5 text-[11px] font-bold text-emerald-700 dark:text-emerald-300">Numerical 3 • Water Displacement (Activity 9.7)</span>
+          <h3 class="mt-2 font-display text-base font-bold text-slate-900 dark:text-white">
+            Q3. A measuring cylinder contains 40 mL of water. When an irregular stone of mass 36 g is lowered gently into it, the level rises to 52 mL. Calculate the volume and density of the stone.
+          </h3>
+          <button onclick="toggleReveal('sol3')" class="theme-btn mt-3 rounded-xl px-4 py-2 text-xs font-bold transition">👁️ Show Step-by-Step Solution</button>
+          <div id="sol3" class="hidden mt-4 rounded-xl bg-slate-50 dark:bg-slate-800 p-4 border border-slate-200 dark:border-slate-700 text-sm text-slate-700 dark:text-slate-200 space-y-1.5">
+            <p><strong>Volume of Stone:</strong> 52 mL − 40 mL = 12 mL = <strong class="text-emerald-600 dark:text-emerald-400">12 cm³</strong></p>
+            <p><strong>Density:</strong> 36 g ÷ 12 cm³ = <strong class="text-blue-600 dark:text-cyan-400">3.0 g/cm³</strong> (3000 kg/m³)</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+          <span class="rounded-md bg-amber-100 dark:bg-amber-900/50 px-2 py-0.5 text-[11px] font-bold text-amber-800 dark:text-amber-300">Numerical 4 • Real-Life Liquid Density</span>
+          <h3 class="mt-2 font-display text-base font-bold text-slate-900 dark:text-white">
+            Q4. An empty beaker weighs 50 g. When 200 mL of cooking oil is poured into it (without pressing tare), the digital balance reads 232 g. Calculate the density of the oil in g/mL.
+          </h3>
+          <button onclick="toggleReveal('sol4')" class="theme-btn mt-3 rounded-xl px-4 py-2 text-xs font-bold transition">👁️ Show Step-by-Step Solution</button>
+          <div id="sol4" class="hidden mt-4 rounded-xl bg-slate-50 dark:bg-slate-800 p-4 border border-slate-200 dark:border-slate-700 text-sm text-slate-700 dark:text-slate-200 space-y-1.5">
+            <p><strong>Mass of Oil:</strong> 232 g − 50 g = <strong class="text-amber-600 dark:text-amber-400">182 g</strong></p>
+            <p><strong>Density of Oil:</strong> 182 g ÷ 200 mL = <strong class="text-blue-600 dark:text-cyan-400">0.91 g/mL</strong> (910 kg/m³)</p>
+          </div>
+        </div>
+
+        <div class="rounded-2xl bg-white dark:bg-slate-900 p-5 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+          <span class="rounded-md bg-purple-100 dark:bg-purple-900/50 px-2 py-0.5 text-[11px] font-bold text-purple-700 dark:text-purple-300">Conceptual Question 5 • Lab Skills</span>
+          <h3 class="mt-2 font-display text-base font-bold text-slate-900 dark:text-white">
+            Q5. (a) How does reading the meniscus differ for water vs. dark coloured liquids? (b) Why is a 100 mL cylinder better than a 50 mL or 500 mL cylinder for measuring 70 mL of water?
+          </h3>
+          <button onclick="toggleReveal('sol5')" class="theme-btn mt-3 rounded-xl px-4 py-2 text-xs font-bold transition">👁️ Show Complete Answer</button>
+          <div id="sol5" class="hidden mt-4 rounded-xl bg-slate-50 dark:bg-slate-800 p-4 border border-slate-200 dark:border-slate-700 text-sm text-slate-700 dark:text-slate-200 space-y-1.5">
+            <p><strong>(a)</strong> For <strong>water (colourless)</strong>, align eye level with the <strong>bottom of the meniscus</strong>. For <strong>dark coloured liquids</strong>, align with the <strong>top of the meniscus</strong>.</p>
+            <p><strong>(b)</strong> A 50 mL cylinder needs two steps (inconvenient); a 500 mL cylinder has a large 5 mL least count (less accurate). A <strong>100 mL cylinder</strong> measures 70 mL in one step with 1 mL accuracy.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         TAB 8: GAMIFIED QUIZ SESSION (6 MCQs)
+         ===================================================================== -->
+    <section id="tab-quiz" class="tab-panel space-y-6">
+      <div class="flex flex-wrap items-center justify-between gap-4 border-b border-slate-200 dark:border-slate-800 pb-4">
+        <div>
+          <span class="theme-badge rounded-full px-3 py-1 text-xs font-bold uppercase tracking-wider">Gamified Assessment</span>
+          <h2 class="mt-2 font-display text-2xl font-extrabold text-slate-900 dark:text-white sm:text-3xl">Density Master Quiz Challenge 🏆</h2>
+        </div>
+        <div class="flex items-center gap-3">
+          <div class="rounded-xl bg-amber-100 dark:bg-amber-900/50 px-3.5 py-1.5 text-xs font-extrabold text-amber-800 dark:text-amber-200">
+            ⭐ Score: <span id="quizScoreDisplay">0</span> / 60 XP
+          </div>
+          <div class="rounded-xl bg-rose-100 dark:bg-rose-900/50 px-3.5 py-1.5 text-xs font-extrabold text-rose-800 dark:text-rose-200">
+            🔥 Streak: <span id="quizStreakDisplay">0</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="mx-auto max-w-3xl rounded-3xl bg-white dark:bg-slate-900 p-6 sm:p-8 shadow-soft dark:shadow-soft-dark border border-slate-200 dark:border-slate-800">
+        <div class="mb-6">
+          <div class="flex justify-between text-xs font-bold text-slate-500 dark:text-slate-400 mb-1.5">
+            <span id="quizCounter">Question 1 of 6</span>
+            <span id="quizPercent">0% Complete</span>
+          </div>
+          <div class="h-2.5 w-full overflow-hidden rounded-full bg-slate-100 dark:bg-slate-800">
+            <div id="quizProgressBar" class="theme-gradient h-full rounded-full transition-all duration-500" style="width: 0%;"></div>
+          </div>
+        </div>
+
+        <div id="quizQuestionBox">
+          <h3 id="quizQuestionText" class="font-display text-lg sm:text-xl font-bold text-slate-900 dark:text-white leading-snug"></h3>
+          <div id="quizOptions" class="mt-5 grid gap-3"></div>
+          <div id="quizFeedback" class="hidden mt-5 rounded-2xl p-4 text-sm font-medium"></div>
+          <div class="mt-6 flex justify-end">
+            <button id="quizNextBtn" onclick="nextQuizQuestion()" class="hidden theme-btn rounded-xl px-6 py-2.5 text-sm font-bold shadow transition">
+              Next Question →
+            </button>
+          </div>
+        </div>
+
+        <div id="quizResultBox" class="hidden text-center py-6 space-y-4">
+          <div class="text-6xl">🏆</div>
+          <h3 id="quizRankTitle" class="font-display text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white"></h3>
+          <p id="quizSummaryText" class="text-slate-600 dark:text-slate-300 max-w-md mx-auto text-sm"></p>
+          <div class="inline-flex items-center gap-4 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 px-6 py-3">
+            <div>
+              <p class="text-[11px] uppercase font-bold text-slate-400">Final Score</p>
+              <p id="quizFinalScore" class="font-display text-2xl font-extrabold text-blue-600 dark:text-cyan-400"></p>
+            </div>
+            <div class="h-8 w-px bg-slate-200 dark:bg-slate-700"></div>
+            <div>
+              <p class="text-[11px] uppercase font-bold text-slate-400">Accuracy</p>
+              <p id="quizFinalAcc" class="font-display text-2xl font-extrabold text-emerald-600 dark:text-emerald-400"></p>
+            </div>
+          </div>
+          <div class="pt-2">
+            <button onclick="restartQuiz()" class="theme-btn rounded-xl px-6 py-3 text-sm font-bold shadow-md transition">
+              🔄 Play Quiz Again
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PREV / NEXT NAVIGATION -->
+    <div class="mt-10 flex items-center justify-between border-t border-slate-200 dark:border-slate-800 pt-6">
+      <button id="prevTabBtn" onclick="navigateTab(-1)" class="rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 px-4 py-2.5 text-xs sm:text-sm font-bold text-slate-700 dark:text-slate-200 shadow-sm hover:bg-slate-50 dark:hover:bg-slate-800 disabled:opacity-40 transition">
+        ← Previous Topic
+      </button>
+      <span id="pageIndicator" class="text-xs font-semibold text-slate-400">Page 1 of 8</span>
+      <button id="nextTabBtn" onclick="navigateTab(1)" class="theme-btn rounded-xl px-4 py-2.5 text-xs sm:text-sm font-bold shadow-sm disabled:opacity-40 transition">
+        Next Topic →
+      </button>
+    </div>
+  </main>
+
+  <!-- ==================== GLOBAL FOOTER ==================== -->
+  <footer class="mt-12 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-6 transition-colors">
+    <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-500 dark:text-slate-400">
+      <p>📘 Aligned with <strong>NCERT Class 8 Science (Curiosity)</strong> — Chapter 9 (Sections 9.4, 9.5 &amp; Activities 9.3–9.7)</p>
+      <p class="font-semibold text-slate-700 dark:text-slate-200">
+        Designed &amp; Authored by <span class="text-blue-600 dark:text-cyan-400 font-bold">Hrishikesh M, PGT Physics</span>
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE JAVASCRIPT ENGINE ==================== -->
+  <script>
+    /* =========================================================================
+       0. COLOR PALETTE & DARK MODE THEME ENGINE
+       ========================================================================= */
+    function setPalette(name) {
+      document.documentElement.setAttribute('data-palette', name);
+      document.querySelectorAll('.pal-dot').forEach(dot => {
+        dot.classList.remove('ring-2', 'ring-white', 'scale-110');
+        dot.classList.add('opacity-75');
+      });
+      const active = document.getElementById('pal-' + name);
+      if (active) {
+        active.classList.add('ring-2', 'ring-white', 'scale-110');
+        active.classList.remove('opacity-75');
+      }
+    }
+
+    function toggleDarkMode() {
+      const html = document.documentElement;
+      const isDark = html.classList.toggle('dark');
+      document.getElementById('darkModeIcon').textContent = isDark ? '☀️' : '🌙';
+      document.getElementById('darkModeLabel').textContent = isDark ? 'Light Mode' : 'Dark Mode';
+      // Re-render SVGs so stroke/text contrast adapts cleanly to dark mode
+      selectCylinder(currentCylSize);
+      renderMeniscus();
+      renderDisplacementSvg();
+    }
+
+    /* =========================================================================
+       1. TAB NAVIGATION & MODULE PROGRESS TRACKER
+       ========================================================================= */
+    const tabOrder = [
+      'tab-float', 'tab-density', 'tab-mass', 'tab-volume',
+      'tab-meniscus', 'tab-solids', 'tab-practice', 'tab-quiz'
+    ];
+    let currentTabIndex = 0;
+    const visitedTabs = new Set(['tab-float']);
+
+    function switchTab(tabId) {
+      const idx = tabOrder.indexOf(tabId);
+      if (idx === -1) return;
+      currentTabIndex = idx;
+      visitedTabs.add(tabId);
+
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.getElementById(tabId).classList.add('active');
+
+      document.querySelectorAll('.tab-btn').forEach(btn => {
+        const isSelected = btn.dataset.tab === tabId;
+        btn.classList.toggle('theme-tab-active', isSelected);
+        btn.classList.toggle('text-slate-600', !isSelected);
+        btn.classList.toggle('dark:text-slate-300', !isSelected);
+        if (isSelected) {
+          btn.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        }
+      });
+
+      const pct = Math.round((visitedTabs.size / tabOrder.length) * 100);
+      document.getElementById('progressBar').style.width = pct + '%';
+      document.getElementById('progressText').textContent = `${visitedTabs.size}/${tabOrder.length}`;
+      document.getElementById('pageIndicator').textContent = `Page ${idx + 1} of ${tabOrder.length}`;
+
+      document.getElementById('prevTabBtn').disabled = idx === 0;
+      document.getElementById('nextTabBtn').disabled = idx === tabOrder.length - 1;
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function navigateTab(delta) {
+      const nextIdx = currentTabIndex + delta;
+      if (nextIdx >= 0 && nextIdx < tabOrder.length) switchTab(tabOrder[nextIdx]);
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => switchTab(btn.dataset.tab));
+    });
+
+    function toggleReveal(id) {
+      document.getElementById(id).classList.toggle('hidden');
+    }
+
+    /* =========================================================================
+       2. TAB 1: SCIENTIFICALLY ACCURATE FLOAT OR SINK TANK (WATERLINE = 32%)
+       ========================================================================= */
+    // Water surface is strictly at top: 32%.
+    // Floating objects sit ACROSS the 32% waterline so their submerged fraction matches ρ / ρ_water!
+    const tankCatalog = {
+      apple: {
+        emoji: '🍎', name: 'Apple', density: '0.80 g/cm³', floats: true,
+        // ~80% submerged -> top edge slightly above 32%, bulk dips below 32%
+        restTop: '30%',
+        note: 'Apples contain ~25% air spaces (ρ ≈ 0.80 g/cm³), so they float right at the surface with roughly 80% of their body submerged underwater!'
+      },
+      wood: {
+        emoji: '🪵', name: 'Wood Block', density: '0.65 g/cm³', floats: true,
+        // ~65% submerged -> sits straddling the waterline
+        restTop: '28.5%',
+        note: 'Wood (ρ ≈ 0.65 g/cm³) floats on the water surface with about 65% of its thickness submerged below the waterline.'
+      },
+      stone: {
+        emoji: '🪨', name: 'Stone', density: '3.28 g/cm³', floats: false,
+        restTop: '83%',
+        note: 'Stone is 3.28× denser than water, so downward gravity overcomes buoyancy and it sinks straight to the tank floor.'
+      },
+      spoon: {
+        emoji: '🥄', name: 'Steel Spoon', density: '7.80 g/cm³', floats: false,
+        restTop: '84%',
+        note: 'Stainless steel (7.80 g/cm³) is far denser than water (1.00 g/cm³), causing it to sink immediately to the bottom.'
+      },
+      oil: {
+        emoji: '🧴', name: 'Cooking Oil', density: '0.91 g/cm³', floats: 'oil',
+        note: 'Oil (0.91 g/cm³) is immiscible and less dense than water, so it spreads into a continuous golden layer floating directly on the water surface!'
+      },
+      rice: {
+        emoji: '🌾', name: 'Husk & Rice', density: 'Husk < 1, Rice ~1.4', floats: 'both',
+        note: 'While washing rice, light husk particles float right on the water surface while denser rice grains sink to the bottom!'
+      }
+    };
+
+    function createSplash(container, leftPct) {
+      const ripple = document.createElement('div');
+      ripple.className = 'splash-ripple absolute w-12 h-1.5 rounded-full bg-white/80 pointer-events-none';
+      ripple.style.left = leftPct + '%';
+      ripple.style.top = '31.5%';
+      container.appendChild(ripple);
+      setTimeout(() => ripple.remove(), 850);
+    }
+
+    function dropObject(key) {
+      const item = tankCatalog[key];
+      const container = document.getElementById('tankItems');
+      const feedback = document.getElementById('tankFeedback');
+
+      if (item.floats === 'oil') {
+        document.getElementById('oilSurfaceLayer').classList.remove('hidden');
+        createSplash(container, 50);
+        feedback.innerHTML = `<span class="font-bold text-amber-400">Cooking Oil (0.91 g/cm³)</span> → <span class="text-emerald-400 font-bold">FORMS FLOATING SURFACE LAYER</span>.<br/>${item.note}`;
+        return;
+      }
+
+      if (item.floats === 'both') {
+        spawnTankEl(container, '🌾', true, '28.5%', 24);
+        spawnTankEl(container, '🌾', true, '29%', 38);
+        spawnTankEl(container, '🍚', false, '84%', 62);
+        spawnTankEl(container, '🍚', false, '85%', 74);
+        feedback.innerHTML = `<span class="font-bold text-cyan-400">${item.name}</span> → <span class="text-amber-300 font-bold">HUSK FLOATS ON SURFACE / RICE SINKS</span>.<br/>${item.note}`;
+        return;
+      }
+
+      const randX = 16 + Math.floor(Math.random() * 68);
+      spawnTankEl(container, item.emoji, item.floats, item.restTop, randX);
+
+      const badge = item.floats
+        ? '<span class="text-emerald-400 font-bold">FLOATS (Partially Submerged)</span>'
+        : '<span class="text-rose-400 font-bold">SINKS TO BOTTOM</span>';
+      feedback.innerHTML = `<span class="font-bold text-cyan-400">${item.name}</span> (${item.density}) → ${badge}.<br/>${item.note}`;
+    }
+
+    function spawnTankEl(container, emoji, floats, restTop, leftPct) {
+      const el = document.createElement('div');
+      el.textContent = emoji;
+      el.className = 'absolute text-3xl select-none transition-all duration-700 ease-out';
+      el.style.left = leftPct + '%';
+      el.style.transform = 'translateX(-50%)';
+      el.style.top = '4%';
+      container.appendChild(el);
+
+      requestAnimationFrame(() => {
+        setTimeout(() => {
+          el.style.top = restTop;
+          setTimeout(() => createSplash(container, leftPct), 220);
+          if (floats) {
+            setTimeout(() => el.classList.add('bobbing-surface'), 720);
+          }
+        }, 30);
+      });
+    }
+
+    function resetTank() {
+      document.getElementById('tankItems').innerHTML = '';
+      document.getElementById('oilSurfaceLayer').classList.add('hidden');
+      document.getElementById('tankFeedback').innerHTML = '<span class="font-bold text-cyan-400">Lab Log:</span> Tank cleared! Click an object above to test realistic buoyancy.';
+    }
+
+    /* =========================================================================
+       3. TAB 2: UNIFORM FOREST ANALOGY & DENSITY CALCULATOR
+       ========================================================================= */
+    // Pre-computed well-spread coordinates across the full fixed forest area (0-100%)
+    const forestCoords = [
+      [10,72],[30,75],[52,70],[74,74],[90,71],[20,48],[42,50],[64,47],
+      [84,52],[14,26],[36,28],[58,25],[80,29],[25,62],[48,60],[70,63],
+      [88,38],[8,56],[32,40],[55,39],[76,41],[18,78],[40,79],[62,77],
+      [82,78],[26,22],[46,24],[68,22],[92,60],[12,40],[44,72],[66,56]
+    ];
+
+    function updateForestSim(count) {
+      const canvas = document.getElementById('forestCanvas');
+      const label = document.getElementById('forestLabel');
+      const n = parseInt(count, 10);
+      let desc = 'Medium Density';
+      if (n >= 22) desc = 'High Density (Dense Forest)';
+      else if (n <= 10) desc = 'Low Density (Less Dense)';
+
+      label.textContent = `${desc} (${n} Trees)`;
+      canvas.innerHTML = '';
+
+      // Pick n trees evenly distributed across the whole area
+      for (let i = 0; i < n; i++) {
+        const [x, y] = forestCoords[i];
+        const span = document.createElement('span');
+        span.textContent = '🌲';
+        span.className = 'absolute text-2xl -translate-x-1/2 -translate-y-1/2 transition-all duration-300 drop-shadow-sm';
+        span.style.left = x + '%';
+        span.style.top = y + '%';
+        canvas.appendChild(span);
+      }
+    }
+
+    function updateDensityCalc() {
+      const m = parseFloat(document.getElementById('calcMass').value) || 0;
+      const v = parseFloat(document.getElementById('calcVol').value) || 0;
+      if (m <= 0 || v <= 0) return;
+
+      const dGcm3 = m / v;
+      const dKgm3 = dGcm3 * 1000;
+      document.getElementById('resGcm3').textContent = dGcm3.toFixed(2);
+      document.getElementById('resKgm3').textContent = Math.round(dKgm3);
+      document.getElementById('resRel').textContent = dGcm3.toFixed(2);
+
+      const verdict = document.getElementById('resVerdict');
+      if (dGcm3 < 1) {
+        verdict.innerHTML = `💧 Relative Density &lt; 1 → Less dense than water → <span class="text-emerald-600 dark:text-emerald-400 font-bold">FLOATS</span> (${Math.round(dGcm3 * 100)}% submerged).`;
+      } else if (dGcm3 > 1) {
+        verdict.innerHTML = `⚓ Relative Density &gt; 1 → <strong>${dGcm3.toFixed(2)}× denser than water</strong> → <span class="text-rose-600 dark:text-rose-400 font-bold">SINKS</span>.`;
+      } else {
+        verdict.innerHTML = `⚖️ Relative Density = 1 → Same density as pure water at room temperature!`;
+      }
+    }
+
+    function setCalcPreset(m, v) {
+      document.getElementById('calcMass').value = m;
+      document.getElementById('calcVol').value = v;
+      updateDensityCalc();
+    }
+
+    /* =========================================================================
+       4. TAB 3: ACTIVITY 9.3 DIGITAL WEIGHING BALANCE
+       ========================================================================= */
+    const balState = { power: false, containerType: '', containerMass: 0, objectMass: 0, tareOffset: 0 };
+
+    function markChecklist(id, done) {
+      const el = document.getElementById(id);
+      if (!el) return;
+      el.querySelector('span').textContent = done ? '✅' : '⬜';
+      el.classList.toggle('bg-emerald-50', done);
+      el.classList.toggle('dark:bg-emerald-950/40', done);
+    }
+
+    function renderBalance() {
+      const lcd = document.getElementById('balLcd');
+      const dot = document.getElementById('balStatusDot');
+      const tareBadge = document.getElementById('balTareBadge');
+      const btnPower = document.getElementById('btnPower');
+      const btnTare = document.getElementById('btnTare');
+
+      if (!balState.power) {
+        lcd.textContent = '--.-- g';
+        lcd.className = 'lcd-display text-3xl sm:text-4xl font-bold text-slate-700';
+        dot.textContent = '● OFF';
+        dot.className = 'text-[10px] font-bold uppercase tracking-widest text-slate-500';
+        tareBadge.classList.add('hidden');
+        btnPower.textContent = '⏻ Switch ON';
+        btnTare.disabled = true;
+        return;
+      }
+
+      const reading = Math.max(0, (balState.containerMass + balState.objectMass) - balState.tareOffset);
+      lcd.textContent = reading.toFixed(3) + ' g';
+      lcd.className = 'lcd-display text-3xl sm:text-4xl font-bold text-emerald-400';
+      dot.textContent = '● ON (READY)';
+      dot.className = 'text-[10px] font-bold uppercase tracking-widest text-emerald-400';
+      btnPower.textContent = '⏻ Switch OFF';
+      btnTare.disabled = false;
+      tareBadge.classList.toggle('hidden', balState.tareOffset === 0);
+    }
+
+    function balanceTogglePower() {
+      balState.power = !balState.power;
+      if (balState.power) {
+        markChecklist('chk1', true);
+        document.getElementById('balFeedback').innerHTML = '<strong>Step 1 Done!</strong> Display shows 0.000 g. Now place a <strong>Watch Glass</strong> (for stone/key) or <strong>Beaker</strong> (for water).';
+      }
+      renderBalance();
+    }
+
+    function balancePlaceContainer(type) {
+      if (!balState.power) {
+        document.getElementById('balFeedback').innerHTML = '⚠️ Please <strong>Switch ON</strong> the balance first!';
+        return;
+      }
+      balState.objectMass = 0;
+      balState.tareOffset = 0;
+      balState.containerType = type;
+      document.getElementById('balObjectVis').classList.add('scale-0');
+      document.getElementById('balWaterFill').classList.add('hidden');
+      const vis = document.getElementById('balContainerVis');
+      vis.classList.remove('hidden');
+
+      balState.containerMass = type === 'watchglass' ? 24.500 : 45.200;
+      const cName = type === 'watchglass' ? 'Watch Glass' : 'Beaker';
+      markChecklist('chk2', true);
+      document.getElementById('balFeedback').innerHTML = `<strong>${cName} placed!</strong> Mass = ${balState.containerMass.toFixed(3)} g. Now press <strong>TARE / Reset to 0</strong>!`;
+      renderBalance();
+    }
+
+    function balanceTare() {
+      if (!balState.power) return;
+      balState.tareOffset = balState.containerMass + balState.objectMass;
+      if (balState.containerMass > 0) markChecklist('chk3', true);
+      document.getElementById('balFeedback').innerHTML = '<strong>TARE Complete!</strong> Display reset to <strong>0.000 g</strong> (Fig. 9.12b). Now add your sample!';
+      renderBalance();
+    }
+
+    function balancePlaceObject(obj) {
+      if (!balState.power) {
+        document.getElementById('balFeedback').innerHTML = '⚠️ Switch ON the balance first!';
+        return;
+      }
+      if (obj === 'water' && balState.containerType !== 'beaker') {
+        document.getElementById('balFeedback').innerHTML = '⚠️ <strong>Lab Safety Tip (NCERT Note):</strong> Liquids cannot be poured onto a flat pan or watch glass! Place the <strong>Beaker</strong> first, press TARE, then pour 50 mL water.';
+        return;
+      }
+
+      const samples = {
+        stone: { mass: 16.400, emoji: '🪨', name: 'Stone (NCERT Example)' },
+        key:   { mass: 23.400, emoji: '🗝️', name: 'Metal Key' },
+        water: { mass: 50.000, emoji: '',   name: '50 mL Water' }
+      };
+      const s = samples[obj];
+      balState.objectMass = s.mass;
+
+      const vis = document.getElementById('balObjectVis');
+      const wFill = document.getElementById('balWaterFill');
+      if (obj === 'water') {
+        vis.classList.add('scale-0');
+        wFill.classList.remove('hidden');
+      } else {
+        wFill.classList.add('hidden');
+        vis.textContent = s.emoji;
+        vis.classList.remove('scale-0');
+      }
+
+      const shown = (balState.containerMass + balState.objectMass) - balState.tareOffset;
+      if (balState.containerMass > 0 && balState.tareOffset === balState.containerMass) {
+        markChecklist('chk4', true);
+        document.getElementById('balFeedback').innerHTML = `🎉 <strong>Exact Measurement!</strong> Mass of <strong>${s.name}</strong> = <strong>${shown.toFixed(3)} g</strong>.`;
+      } else if (balState.containerMass > 0 && balState.tareOffset === 0) {
+        document.getElementById('balFeedback').innerHTML = `⚠️ Reading is <strong>${shown.toFixed(3)} g</strong> (includes container mass!). Remember to press <strong>TARE</strong> before adding the sample.`;
+      } else {
+        document.getElementById('balFeedback').innerHTML = `Measured <strong>${s.name}</strong>: <strong>${shown.toFixed(3)} g</strong>. Always use a watch glass or beaker in real labs!`;
+      }
+      renderBalance();
+    }
+
+    function balanceResetAll() {
+      balState.power = false; balState.containerType = ''; balState.containerMass = 0; balState.objectMass = 0; balState.tareOffset = 0;
+      document.getElementById('balContainerVis').classList.add('hidden');
+      document.getElementById('balWaterFill').classList.add('hidden');
+      document.getElementById('balObjectVis').classList.add('scale-0');
+      ['chk1', 'chk2', 'chk3', 'chk4'].forEach(id => markChecklist(id, false));
+      document.getElementById('balFeedback').innerHTML = '<strong>Instruction:</strong> Start by clicking <strong>Switch ON</strong> to power up the digital balance.';
+      renderBalance();
+    }
+
+    /* =========================================================================
+       5. TAB 4: ACTIVITY 9.4 EXACT 10-SUBDIVISION MEASURING CYLINDER SCALE
+       ========================================================================= */
+    let currentCylSize = 100;
+    const cylinderData = {
+      10:  { max: '10 mL',  diff: '1 mL (1 to 2 mL)',     divs: 10, formula: '1 mL ÷ 10',  lc: '0.1 mL', majorLow: 1,  majorMid: 2,  majorHigh: 3 },
+      25:  { max: '25 mL',  diff: '1 mL (5 to 6 mL)',     divs: 10, formula: '1 mL ÷ 10',  lc: '0.1 mL', majorLow: 5,  majorMid: 6,  majorHigh: 7 },
+      100: { max: '100 mL', diff: '10 mL (10 to 20 mL)',  divs: 10, formula: '10 mL ÷ 10', lc: '1 mL',   majorLow: 10, majorMid: 20, majorHigh: 30 },
+      250: { max: '250 mL', diff: '20 mL (20 to 40 mL)',  divs: 10, formula: '20 mL ÷ 10', lc: '2 mL',   majorLow: 20, majorMid: 40, majorHigh: 60 },
+      500: { max: '500 mL', diff: '50 mL (50 to 100 mL)', divs: 10, formula: '50 mL ÷ 10', lc: '5 mL',   majorLow: 50, majorMid: 100, majorHigh: 150 }
+    };
+
+    function selectCylinder(size) {
+      currentCylSize = size;
+      const d = cylinderData[size];
+      document.getElementById('cylMax').textContent = d.max;
+      document.getElementById('cylDiff').textContent = d.diff;
+      document.getElementById('cylDivs').textContent = `${d.divs} equal divisions`;
+      document.getElementById('cylFormula').textContent = d.formula;
+      document.getElementById('cylLC').textContent = d.lc;
+
+      document.querySelectorAll('.cyl-btn').forEach(b => {
+        b.className = 'cyl-btn rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-3.5 py-2 text-xs font-bold';
+      });
+      document.getElementById('cylBtn-' + size).className = 'cyl-btn theme-tab-active rounded-xl px-3.5 py-2 text-xs font-bold';
+
+      const isDark = document.documentElement.classList.contains('dark');
+      const strokeMain = isDark ? '#e2e8f0' : '#0f172a';
+      const strokeSub = isDark ? '#94a3b8' : '#64748b';
+      const glassFill = isDark ? '#1e293b' : '#ffffff';
+
+      // Draw EXACTLY 20 intervals (2 full major intervals, 10 subdivisions each!)
+      let ticks = '';
+      for (let i = 0; i <= 20; i++) {
+        const y = 210 - (i * 8.5);
+        const isMajor = i % 10 === 0;
+        const isHalf = i % 5 === 0 && !isMajor;
+        const x2 = isMajor ? 92 : (isHalf ? 82 : 73);
+        ticks += `<line x1="54" y1="${y}" x2="${x2}" y2="${y}" stroke="${isMajor ? strokeMain : strokeSub}" stroke-width="${isMajor ? 2 : (isHalf ? 1.4 : 1)}"/>`;
+        if (isMajor) {
+          const val = i === 0 ? d.majorLow : (i === 10 ? d.majorMid : d.majorHigh);
+          ticks += `<text x="97" y="${y + 4}" font-size="11" font-weight="800" fill="${strokeMain}">${val}</text>`;
+        }
+      }
+
+      // Highlight 1 single small division bracket between i=10 and i=11
+      const y10 = 210 - (10 * 8.5);
+      const y11 = 210 - (11 * 8.5);
+
+      document.getElementById('cylScaleSvg').innerHTML = `
+        <rect x="44" y="20" width="76" height="205" rx="6" fill="${glassFill}" stroke="${strokeMain}" stroke-width="2.2"/>
+        <text x="54" y="34" font-size="9" font-weight="800" fill="#0284c7">mL (Zoom)</text>
+        ${ticks}
+        <!-- Bracket showing 1 exact subdivision -->
+        <line x1="36" y1="${y11}" x2="42" y2="${y11}" stroke="#ef4444" stroke-width="1.5"/>
+        <line x1="36" y1="${y10}" x2="42" y2="${y10}" stroke="#ef4444" stroke-width="1.5"/>
+        <line x1="36" y1="${y11}" x2="36" y2="${y10}" stroke="#ef4444" stroke-width="1.5"/>
+        <text x="3" y="${(y10 + y11) / 2 + 3}" font-size="8.5" font-weight="800" fill="#ef4444">${d.lc}</text>
+      `;
+    }
+
+    function check70Choice(choice) {
+      const fb = document.getElementById('choice70Feedback');
+      if (choice === 100) {
+        fb.innerHTML = '✅ <strong>Correct!</strong> A <strong>100 mL cylinder</strong> measures 70 mL in a single step with high accuracy (least count = 1 mL).';
+        fb.className = 'mt-2 text-xs text-emerald-700 dark:text-emerald-400 font-semibold';
+      } else if (choice === 50) {
+        fb.innerHTML = '❌ Not ideal! With a 50 mL cylinder you must measure in two steps (50 mL + 20 mL), which is inconvenient and adds error.';
+        fb.className = 'mt-2 text-xs text-rose-700 dark:text-rose-400 font-semibold';
+      } else {
+        fb.innerHTML = '⚠️ Lower accuracy! A 250 mL (2 mL LC) or 500 mL (5 mL LC) cylinder measures in one step, but is less precise than a 100 mL cylinder.';
+        fb.className = 'mt-2 text-xs text-amber-800 dark:text-amber-300 font-semibold';
+      }
+    }
+
+    /* =========================================================================
+       6. TAB 5: ACTIVITY 9.5 MENISCUS & TRUE GEOMETRIC PARALLAX RAY
+       ========================================================================= */
+    let meniscusVol = 50;
+    let liquidType = 'water';
+
+    function setLiquidType(type) {
+      liquidType = type;
+      const wBtn = document.getElementById('btnWaterType');
+      const cBtn = document.getElementById('btnColouredType');
+      if (type === 'water') {
+        wBtn.className = 'rounded-lg bg-sky-600 text-white px-3 py-1.5 transition';
+        cBtn.className = 'rounded-lg text-slate-600 dark:text-slate-300 px-3 py-1.5 transition';
+      } else {
+        cBtn.className = 'rounded-lg bg-purple-600 text-white px-3 py-1.5 transition';
+        wBtn.className = 'rounded-lg text-slate-600 dark:text-slate-300 px-3 py-1.5 transition';
+      }
+      renderMeniscus();
+    }
+
+    function adjustMeniscusVol(delta) {
+      meniscusVol = Math.min(60, Math.max(40, meniscusVol + delta));
+      document.getElementById('trueVolDisplay').textContent = meniscusVol + ' mL';
+      renderMeniscus();
+    }
+
+    function renderMeniscus() {
+      const eyeVal = parseInt(document.getElementById('eyeSlider').value, 10); // -1 = above, 0 = level, 1 = below
+      const svg = document.getElementById('meniscusSvg');
+      const eyeLabel = document.getElementById('eyePosLabel');
+      const readout = document.getElementById('meniscusReadout');
+      const isDark = document.documentElement.classList.contains('dark');
+      const strokeMain = isDark ? '#e2e8f0' : '#0f172a';
+      const glassFill = isDark ? '#0f172a' : '#ffffff';
+
+      // 8 px per mL: 50 mL -> y = 130
+      const trueY = 130 - (meniscusVol - 50) * 8;
+      // Curve edges at (trueY - 8), quadratic control point at (trueY + 8) => exact vertex at trueY!
+      const meniscusBottomY = trueY;
+      const meniscusTopY = trueY - 8;
+      const pivotY = liquidType === 'water' ? meniscusBottomY : meniscusTopY;
+
+      const eyeX = 36;
+      const pivotX = 195; // Center of meniscus
+      const scaleX = 250; // Right wall scale where ray hits
+
+      const eyeY = eyeVal === -1 ? pivotY - 52 : (eyeVal === 1 ? pivotY + 52 : pivotY);
+      // True collinear geometry: project straight line from (eyeX, eyeY) through (pivotX, pivotY) to scaleX!
+      const slope = (pivotY - eyeY) / (pivotX - eyeX);
+      const hitScaleY = pivotY + slope * (scaleX - pivotX);
+      const perceivedVol = Math.round((50 - (hitScaleY - 130) / 8) * 2) / 2;
+
+      const liqColor = liquidType === 'water' ? 'rgba(56, 189, 248, 0.48)' : 'rgba(147, 51, 234, 0.80)';
+      const liqStroke = liquidType === 'water' ? '#0284c7' : '#a855f7';
+
+      let scaleSvg = '';
+      for (let m = 40; m <= 60; m++) {
+        const y = 130 - (m - 50) * 8;
+        const isMajor = m % 10 === 0;
+        const isMid = m % 5 === 0;
+        const w = isMajor ? 28 : (isMid ? 20 : 12);
+        scaleSvg += `<line x1="${scaleX - w}" y1="${y}" x2="${scaleX}" y2="${y}" stroke="${strokeMain}" stroke-width="${isMajor ? 2 : 1}"/>`;
+        if (isMajor) {
+          scaleSvg += `<text x="${scaleX + 6}" y="${y + 4}" font-size="12" font-weight="800" fill="${strokeMain}">${m}</text>`;
+        }
+      }
+
+      const sightColor = eyeVal === 0 ? '#10b981' : '#ef4444';
+
+      svg.innerHTML = `
+        <!-- Cylinder Glass -->
+        <rect x="145" y="20" width="105" height="225" fill="${glassFill}" stroke="${strokeMain}" stroke-width="2.8"/>
+        <!-- Liquid Fill with Exact Concave Meniscus -->
+        <path d="M 147 ${meniscusTopY} Q 197.5 ${meniscusBottomY + 8} 248 ${meniscusTopY} L 248 243 L 147 243 Z" fill="${liqColor}"/>
+        <path d="M 147 ${meniscusTopY} Q 197.5 ${meniscusBottomY + 8} 248 ${meniscusTopY}" fill="none" stroke="${liqStroke}" stroke-width="2.5"/>
+        <!-- Scale Marks on Right Wall -->
+        ${scaleSvg}
+        <!-- Eye Icon -->
+        <g transform="translate(${eyeX}, ${eyeY})">
+          <ellipse cx="0" cy="0" rx="18" ry="10" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+          <circle cx="4" cy="0" r="5" fill="#0f172a"/>
+          <circle cx="5.5" cy="-1.5" r="1.5" fill="#ffffff"/>
+        </g>
+        <!-- True Straight Optical Line of Sight -->
+        <line x1="${eyeX + 18}" y1="${eyeY}" x2="${scaleX}" y2="${hitScaleY}" stroke="${sightColor}" stroke-width="2.2" stroke-dasharray="5,4"/>
+        <!-- Pivot & Projected Scale Hit Dots -->
+        <circle cx="${pivotX}" cy="${pivotY}" r="3.5" fill="${sightColor}"/>
+        <circle cx="${scaleX}" cy="${hitScaleY}" r="4" fill="${sightColor}"/>
+      `;
+
+      if (eyeVal === 0) {
+        eyeLabel.textContent = 'Eye Level (Exact!)';
+        eyeLabel.className = 'text-emerald-600 dark:text-emerald-400 font-bold';
+        readout.className = 'rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 p-3.5 text-xs text-emerald-900 dark:text-emerald-200';
+        readout.innerHTML = `✅ <strong>Accurate Reading: ${meniscusVol} mL!</strong><br/>Eye is horizontally aligned with the <strong>${liquidType === 'water' ? 'bottom' : 'top'} of the meniscus</strong>. Zero parallax error!`;
+      } else if (eyeVal === -1) {
+        eyeLabel.textContent = 'Above (Parallax Error)';
+        eyeLabel.className = 'text-rose-600 dark:text-rose-400 font-bold';
+        readout.className = 'rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 p-3.5 text-xs text-rose-900 dark:text-rose-200';
+        readout.innerHTML = `❌ <strong>Apparent Reading: ~${perceivedVol} mL</strong> (True: ${meniscusVol} mL).<br/>Looking downward from above projects the sightline <strong>below</strong> the true mark!`;
+      } else {
+        eyeLabel.textContent = 'Below (Parallax Error)';
+        eyeLabel.className = 'text-rose-600 dark:text-rose-400 font-bold';
+        readout.className = 'rounded-xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 p-3.5 text-xs text-rose-900 dark:text-rose-200';
+        readout.innerHTML = `❌ <strong>Apparent Reading: ~${perceivedVol} mL</strong> (True: ${meniscusVol} mL).<br/>Looking upward from below projects the sightline <strong>above</strong> the true mark!`;
+      }
+    }
+
+    /* =========================================================================
+       7. TAB 6: CUBOID (ACT 9.6) & WATER DISPLACEMENT LAB (ACT 9.7)
+       ========================================================================= */
+    function setCuboid(l, w, h) {
+      document.getElementById('cubL').value = l;
+      document.getElementById('cubW').value = w;
+      document.getElementById('cubH').value = h;
+      updateCuboid();
+    }
+
+    function updateCuboid() {
+      const l = parseInt(document.getElementById('cubL').value, 10);
+      const w = parseInt(document.getElementById('cubW').value, 10);
+      const h = parseInt(document.getElementById('cubH').value, 10);
+      const vol = l * w * h;
+
+      document.getElementById('lblL').textContent = l + ' cm';
+      document.getElementById('lblW').textContent = w + ' cm';
+      document.getElementById('lblH').textContent = h + ' cm';
+      document.getElementById('cubEquation').textContent = `${l} cm × ${w} cm × ${h} cm`;
+      document.getElementById('cubResult').textContent = `${vol} cm³`;
+
+      const sw = 30 + (l / 35) * 65;
+      const sh = 14 + (h / 15) * 48;
+      const sd = 12 + (w / 25) * 32;
+      const x0 = 32;
+      const y0 = 115 - sh;
+
+      document.getElementById('cuboidSvg').innerHTML = `
+        <polygon points="${x0},${y0} ${x0 + sd},${y0 - sd * 0.6} ${x0 + sw + sd},${y0 - sd * 0.6} ${x0 + sw},${y0}" fill="#fdba74" stroke="#9a3412" stroke-width="1.8"/>
+        <polygon points="${x0 + sw},${y0} ${x0 + sw + sd},${y0 - sd * 0.6} ${x0 + sw + sd},${y0 + sh - sd * 0.6} ${x0 + sw},${y0 + sh}" fill="#ea580c" stroke="#9a3412" stroke-width="1.8"/>
+        <rect x="${x0}" y="${y0}" width="${sw}" height="${sh}" fill="#f97316" stroke="#9a3412" stroke-width="1.8"/>
+        <text x="${x0 + sw / 2 - 10}" y="${y0 + sh + 14}" font-size="10" font-weight="700" fill="#ea580c">l=${l}</text>
+        <text x="${x0 - 26}" y="${y0 + sh / 2 + 3}" font-size="10" font-weight="700" fill="#ea580c">h=${h}</text>
+      `;
+    }
+
+    const irregularCatalog = {
+      stone: { name: 'Stone',      emoji: '🪨', mass: 16.400, vol: 5 },
+      key:   { name: 'Metal Key',  emoji: '🗝️', mass: 23.400, vol: 3 },
+      bolt:  { name: 'Brass Bolt', emoji: '🔩', mass: 33.600, vol: 4 }
+    };
+    let activeIrr = 'stone';
+    let isDipped = false;
+
+    function selectIrregular(key) {
+      activeIrr = key;
+      isDipped = false;
+      document.querySelectorAll('.irr-btn').forEach(b => {
+        b.className = 'irr-btn rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 px-3 py-1.5 text-xs font-bold';
+      });
+      document.getElementById('irr-' + key).className = 'irr-btn theme-tab-active rounded-xl px-3 py-1.5 text-xs font-bold';
+      document.getElementById('btnDipToggle').textContent = '⬇️ Lower Object with Thread';
+      renderDisplacementSvg();
+    }
+
+    function toggleDipObject() {
+      isDipped = !isDipped;
+      const obj = irregularCatalog[activeIrr];
+      document.getElementById('btnDipToggle').textContent = isDipped ? '⬆️ Pull Object Out' : '⬇️ Lower Object with Thread';
+      renderDisplacementSvg();
+
+      if (isDipped) {
+        const finalVol = 50 + obj.vol;
+        const row = document.getElementById('row-' + activeIrr);
+        if (row) {
+          row.className = 'bg-emerald-50/60 dark:bg-emerald-950/30 text-slate-800 dark:text-slate-100';
+          row.innerHTML = `
+            <td class="p-2.5 font-bold">${activeIrr === 'key' ? '2. Metal Key' : '3. Brass Bolt'}</td>
+            <td class="p-2.5">50 mL</td>
+            <td class="p-2.5 font-bold">${finalVol} mL</td>
+            <td class="p-2.5 font-semibold text-blue-600 dark:text-cyan-400">${obj.vol} mL</td>
+            <td class="p-2.5 font-bold text-emerald-700 dark:text-emerald-400">${obj.vol} cm³</td>
+          `;
+        }
+        const dens = (obj.mass / obj.vol).toFixed(2);
+        document.getElementById('finalDensityFormula').innerHTML = `
+          <span>Density (${obj.name}) =</span>
+          <span class="rounded-lg bg-white/15 px-3 py-1">${obj.mass.toFixed(3)} g ÷ ${obj.vol} cm³</span>
+          <span class="text-emerald-300">= ${dens} g/cm³</span>
+        `;
+      }
+    }
+
+    function renderDisplacementSvg() {
+      const obj = irregularCatalog[activeIrr];
+      const currentVol = isDipped ? (50 + obj.vol) : 50;
+      const waterY = 135 - (currentVol - 50) * 5;
+      const objY = isDipped ? 188 : 30;
+      const isDark = document.documentElement.classList.contains('dark');
+      const strokeMain = isDark ? '#cbd5e1' : '#334155';
+      const glassFill = isDark ? '#0f172a' : '#ffffff';
+
+      let marks = '';
+      for (let m = 20; m <= 80; m += 10) {
+        const y = 135 - (m - 50) * 5;
+        marks += `<line x1="65" y1="${y}" x2="82" y2="${y}" stroke="${strokeMain}" stroke-width="1.5"/>`;
+        marks += `<text x="86" y="${y + 3}" font-size="9" font-weight="700" fill="${strokeMain}">${m}</text>`;
+      }
+
+      document.getElementById('dispSvg').innerHTML = `
+        <rect x="60" y="45" width="60" height="175" rx="3" fill="${glassFill}" stroke="${strokeMain}" stroke-width="2.5"/>
+        <rect x="42" y="220" width="96" height="12" rx="4" fill="#94a3b8" stroke="${strokeMain}" stroke-width="2"/>
+        <!-- Water with Curved Meniscus -->
+        <path d="M 62 ${waterY - 4} Q 90 ${waterY + 4} 118 ${waterY - 4} L 118 218 L 62 218 Z" fill="rgba(56, 189, 248, 0.55)"/>
+        <path d="M 62 ${waterY - 4} Q 90 ${waterY + 4} 118 ${waterY - 4}" fill="none" stroke="#0284c7" stroke-width="2"/>
+        <!-- Initial 50 mL Reference Dashed Line when dipped -->
+        ${isDipped ? `<line x1="56" y1="135" x2="124" y2="135" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="3,2"/>` : ''}
+        <!-- Thread -->
+        <line x1="90" y1="6" x2="90" y2="${objY - 8}" stroke="#94a3b8" stroke-width="1.5" stroke-dasharray="3,2"/>
+        <!-- Object -->
+        <text x="90" y="${objY + 10}" text-anchor="middle" font-size="26">${obj.emoji}</text>
+        ${marks}
+        <!-- Reading Pill -->
+        <rect x="128" y="${waterY - 10}" width="52" height="20" rx="6" fill="${isDipped ? '#10b981' : '#0284c7'}"/>
+        <text x="154" y="${waterY + 3}" text-anchor="middle" font-size="10" font-weight="800" fill="#ffffff">${currentVol} mL</text>
+      `;
+    }
+
+    /* =========================================================================
+       8. TAB 8: GAMIFIED QUIZ ENGINE (6 NCERT-ALIGNED MCQs)
+       ========================================================================= */
+    const quizQuestions = [
+      {
+        q: "What is the SI unit of density?",
+        options: ["g/cm³", "kg/m³", "g/mL", "Newton/m³"],
+        correct: 1,
+        explanation: "Since the SI unit of mass is kg and volume is m³, the SI unit of density is kg/m³."
+      },
+      {
+        q: "A 1 Litre (1000 mL) bottle of cooking oil has a mass of 910 g. What does this tell us?",
+        options: [
+          "Its density is 0.91 g/mL, so it is less dense than water and floats.",
+          "Its density is 9.1 g/mL, so it sinks in water.",
+          "Oil has the exact same density as water.",
+          "The bottle is not filled completely."
+        ],
+        correct: 0,
+        explanation: "Density = 910 g ÷ 1000 mL = 0.91 g/mL < 1.00 g/mL (water), so oil floats on water."
+      },
+      {
+        q: "Aluminium has a density of 2.7 g/cm³. What is its Relative Density with respect to water?",
+        options: ["2.7 g/cm³", "2700 kg/m³", "2.7 (no units)", "0.27 g/mL"],
+        correct: 2,
+        explanation: "Relative Density is a pure ratio (2.7 ÷ 1 = 2.7) and therefore has NO units!"
+      },
+      {
+        q: "What is the smallest volume (least count) a standard 100 mL measuring cylinder can read?",
+        options: ["0.1 mL", "1 mL", "2 mL", "5 mL"],
+        correct: 1,
+        explanation: "Between 10 mL and 20 mL there is a 10 mL gap divided into 10 equal subdivisions: 10 ÷ 10 = 1 mL."
+      },
+      {
+        q: "While measuring a dark COLOURED liquid in a measuring cylinder, which part of the meniscus is read?",
+        options: [
+          "The bottom of the meniscus",
+          "The top of the meniscus",
+          "The middle of the cylinder",
+          "Meniscus is ignored for coloured liquids"
+        ],
+        correct: 1,
+        explanation: "For colourless liquids we read the bottom of the meniscus, whereas for dark coloured liquids we read the TOP of the meniscus."
+      },
+      {
+        q: "A stone of mass 16.4 g raises the water level in a measuring cylinder from 50 mL to 55 mL. What is its density?",
+        options: ["0.30 g/cm³", "1.64 g/cm³", "3.28 g/cm³", "5.00 g/cm³"],
+        correct: 2,
+        explanation: "Displaced Volume = 55 − 50 = 5 mL = 5 cm³. Density = 16.4 g ÷ 5 cm³ = 3.28 g/cm³."
+      }
+    ];
+
+    let qIdx = 0, qScore = 0, qStreak = 0, qAnswered = false;
+
+    function loadQuizQuestion() {
+      qAnswered = false;
+      const item = quizQuestions[qIdx];
+      document.getElementById('quizCounter').textContent = `Question ${qIdx + 1} of ${quizQuestions.length}`;
+      const pct = Math.round((qIdx / quizQuestions.length) * 100);
+      document.getElementById('quizPercent').textContent = `${pct}% Complete`;
+      document.getElementById('quizProgressBar').style.width = `${pct}%`;
+
+      document.getElementById('quizQuestionText').textContent = `${qIdx + 1}. ${item.q}`;
+      const optsDiv = document.getElementById('quizOptions');
+      optsDiv.innerHTML = '';
+
+      item.options.forEach((opt, i) => {
+        const btn = document.createElement('button');
+        btn.className = 'quiz-opt w-full text-left rounded-2xl border-2 border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 px-4 py-3.5 text-sm font-semibold text-slate-800 dark:text-slate-100 hover:border-blue-400 transition flex items-center gap-3';
+        btn.innerHTML = `<span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-lg bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-600 text-xs font-bold">${String.fromCharCode(65 + i)}</span> <span>${opt}</span>`;
+        btn.onclick = () => selectQuizOption(i, btn);
+        optsDiv.appendChild(btn);
+      });
+
+      document.getElementById('quizFeedback').classList.add('hidden');
+      document.getElementById('quizNextBtn').classList.add('hidden');
+    }
+
+    function selectQuizOption(selectedIdx, btnEl) {
+      if (qAnswered) return;
+      qAnswered = true;
+      const item = quizQuestions[qIdx];
+      const allBtns = document.querySelectorAll('.quiz-opt');
+      const fb = document.getElementById('quizFeedback');
+
+      allBtns.forEach((b, idx) => {
+        b.disabled = true;
+        if (idx === item.correct) {
+          b.className = 'quiz-opt w-full text-left rounded-2xl border-2 border-emerald-500 bg-emerald-50 dark:bg-emerald-950/50 px-4 py-3.5 text-sm font-bold text-emerald-900 dark:text-emerald-200 flex items-center gap-3';
+        }
+      });
+
+      if (selectedIdx === item.correct) {
+        qScore += 10; qStreak += 1;
+        fb.className = 'mt-5 rounded-2xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 p-4 text-sm text-emerald-900 dark:text-emerald-200';
+        fb.innerHTML = `🎉 <strong>Spot On! (+10 XP)</strong><br/><span class="text-xs">${item.explanation}</span>`;
+      } else {
+        qStreak = 0;
+        btnEl.className = 'quiz-opt w-full text-left rounded-2xl border-2 border-rose-500 bg-rose-50 dark:bg-rose-950/50 px-4 py-3.5 text-sm font-bold text-rose-900 dark:text-rose-200 flex items-center gap-3';
+        fb.className = 'mt-5 rounded-2xl bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800 p-4 text-sm text-rose-900 dark:text-rose-200';
+        fb.innerHTML = `💡 <strong>Not quite!</strong><br/><span class="text-xs">${item.explanation}</span>`;
+      }
+
+      document.getElementById('quizScoreDisplay').textContent = qScore;
+      document.getElementById('quizStreakDisplay').textContent = qStreak;
+      fb.classList.remove('hidden');
+
+      const nextBtn = document.getElementById('quizNextBtn');
+      nextBtn.textContent = qIdx === quizQuestions.length - 1 ? 'View Final Score 🏆' : 'Next Question →';
+      nextBtn.classList.remove('hidden');
+    }
+
+    function nextQuizQuestion() {
+      qIdx++;
+      if (qIdx < quizQuestions.length) loadQuizQuestion();
+      else showQuizResults();
+    }
+
+    function showQuizResults() {
+      document.getElementById('quizProgressBar').style.width = '100%';
+      document.getElementById('quizPercent').textContent = '100% Complete';
+      document.getElementById('quizQuestionBox').classList.add('hidden');
+      document.getElementById('quizResultBox').classList.remove('hidden');
+
+      const totalXP = quizQuestions.length * 10;
+      const acc = Math.round((qScore / totalXP) * 100);
+      document.getElementById('quizFinalScore').textContent = `${qScore} / ${totalXP} XP`;
+      document.getElementById('quizFinalAcc').textContent = `${acc}%`;
+
+      let rank = 'Junior Scientist 🔬';
+      let msg = 'Good start! Revisit the virtual labs and try again for 100%.';
+      if (acc === 100) { rank = 'Grand Density Master! 🏆'; msg = 'Outstanding! You have mastered every NCERT concept and lab activity.'; }
+      else if (acc >= 67) { rank = 'Physics Explorer! 🌟'; msg = 'Great job! You have a strong grasp of density, buoyancy, and lab measurements.'; }
+      document.getElementById('quizRankTitle').textContent = rank;
+      document.getElementById('quizSummaryText').textContent = msg;
+    }
+
+    function restartQuiz() {
+      qIdx = 0; qScore = 0; qStreak = 0;
+      document.getElementById('quizScoreDisplay').textContent = '0';
+      document.getElementById('quizStreakDisplay').textContent = '0';
+      document.getElementById('quizResultBox').classList.add('hidden');
+      document.getElementById('quizQuestionBox').classList.remove('hidden');
+      loadQuizQuestion();
+    }
+
+    /* =========================================================================
+       9. INITIALIZE ALL SIMULATIONS ON LOAD
+       ========================================================================= */
+    window.addEventListener('DOMContentLoaded', () => {
+      switchTab('tab-float');
+      updateForestSim(26);
+      updateDensityCalc();
+      renderBalance();
+      selectCylinder(100);
+      renderMeniscus();
+      updateCuboid();
+      renderDisplacementSvg();
+      loadQuizQuestion();
+    });
+  </script>
+</body>
+</html>
